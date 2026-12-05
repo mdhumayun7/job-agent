@@ -1,0 +1,245 @@
+[greenhouse] Discord: 32 jobs fetched
+[greenhouse] Lyft: 147 jobs fetched
+[greenhouse] Coinbase: 259 jobs fetched
+[greenhouse] Robinhood: 182 jobs fetched
+[greenhouse] Pinterest: 144 jobs fetched
+[greenhouse] Airbnb: 191 jobs fetched
+[greenhouse] Instacart: 104 jobs fetched
+[greenhouse] Razorpay: 16 jobs fetched
+[greenhouse] GitLab: 231 jobs fetched
+[workday:postman] using India location facet (locations, 2 value(s))
+[greenhouse] Stripe: 750 jobs fetched
+[greenhouse] Groww: 9 jobs fetched
+[workday:browserstack] using India location facet (locations, 4 value(s))
+[greenhouse] InMobi: 64 jobs fetched
+[greenhouse] Cloudflare: 539 jobs fetched
+[workday:postman] Postman: 18 jobs fetched (India, 4 with full description)
+[ashby] Snowflake: 398 jobs fetched
+[ashby] Confluent: 0 jobs fetched
+[greenhouse] Anthropic: 668 jobs fetched
+[lever] CRED: 11 jobs fetched
+[workable] Hugging Face: 9 jobs fetched
+[workday:browserstack] BrowserStack: 31 jobs fetched (India, 3 with full description)
+[atlassian] Atlassian: 209 jobs fetched
+[greenhouse] MongoDB: 432 jobs fetched
+[greenhouse] Databricks: 847 jobs fetched
+[greenhouse] Elastic: 364 jobs fetched
+[greenhouse] Datadog: 392 jobs fetched
+[infosys] Infosys: 950 jobs fetched
+[workday:nvidia] using India location facet (locationHierarchy1, 1 value(s))
+[workday:intel] using India location facet (locations, 2 value(s))
+[makemytrip] MakeMyTrip: 50 jobs fetched
+[eightfold:microsoft.com] rate limited (429), waiting 10s
+[amazon] Amazon: 600 jobs fetched (country=IND, total available=2010)
+[ibm] IBM: 1500 jobs fetched (India, total=3248)
+[workday:cisco] using India location facet (locations, 12 value(s))
+[workday:intel] Intel: 110 jobs fetched (India, 13 with full description)
+[jibe:careers.amd.com] AMD: 222 jobs fetched (location=India, total=222)
+[workday:salesforce] using India location facet (CF_-_REC_-_LRV_-_Job_Posting_Anchor_-_Country_from_Job_Posting_Location_Extended, 1 value(s))
+[eightfold:microsoft.com] rate limited (429), waiting 10s
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[smartrecruiters] Freshworks: 100 jobs fetched
+[workday:adobe] using India location facet (locationCountry, 1 value(s))
+[workday:salesforce] Salesforce: 105 jobs fetched (India, 7 with full description)
+[smartrecruiters] ServiceNow: 0 jobs fetched
+[eightfold:qualcomm.com] rate limited (429), waiting 20s
+[eightfold:microsoft.com] rate limited (429), waiting 20s
+[workday:adobe] Adobe: 56 jobs fetched (India, 6 with full description)
+[workday:broadcom] using India location facet (locations, 5 value(s))
+[workday:broadcom] rate limited (429), waiting 10s
+[workday:redhat] using India location facet (a, 1 value(s))
+[workday:redhat] Red Hat: 4 jobs fetched (India, 0 with full description)
+[workday:nvidia] rate limited (429), waiting 10s
+[workday:cisco] rate limited (429), waiting 10s
+[workday:broadcom] rate limited (429), waiting 10s
+[workday:cisco] attempt 2/2 failed for https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Engineer---Backend---AI-Integration_2023508: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Engineer---Backend---AI-Integration_2023508
+[workday:cisco] detail fetch failed for /job/Bangalore-India/Software-Engineer---Backend---AI-Integration_2023508: workday:cisco request failed after 2 attempts: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Engineer---Backend---AI-Integration_2023508 -- 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Engineer---Backend---AI-Integration_2023508 -- keeping list fields only
+[workday:cisco] rate limited (429), waiting 10s
+[workday:nvidia] rate limited (429), waiting 10s
+[eightfold:qualcomm.com] rate limited (429), waiting 30s
+[eightfold:microsoft.com] rate limited (429), waiting 30s
+[oracle:CX_1001@enterpriseplatform] Dell Technologies: 85 jobs fetched (India, scanned 600 of 600, 15 with full description)
+[workday:hpe] using India location facet (locations, 43 value(s))
+[workday:hpe] rate limited (429), waiting 10s
+[workday:broadcom] rate limited (429), waiting 10s
+[workday:cisco] attempt 2/2 failed for https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Platform-Software-Engineer---Golang--Openshift--5-8-Years-_2032618: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Platform-Software-Engineer---Golang--Openshift--5-8-Years-_2032618
+[workday:cisco] detail fetch failed for /job/Bangalore-India/Platform-Software-Engineer---Golang--Openshift--5-8-Years-_2032618: workday:cisco request failed after 2 attempts: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Platform-Software-Engineer---Golang--Openshift--5-8-Years-_2032618 -- 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Platform-Software-Engineer---Golang--Openshift--5-8-Years-_2032618 -- keeping list fields only
+[workday:cisco] rate limited (429), waiting 10s
+[workday:nvidia] attempt 2/2 failed for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-GPU-Compiler-Development-Engineer_JR2026886: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-GPU-Compiler-Development-Engineer_JR2026886
+[workday:nvidia] detail fetch failed for /job/India-Bengaluru/Senior-GPU-Compiler-Development-Engineer_JR2026886: workday:nvidia request failed after 2 attempts: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-GPU-Compiler-Development-Engineer_JR2026886 -- 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-GPU-Compiler-Development-Engineer_JR2026886 -- keeping list fields only
+[workday:nvidia] rate limited (429), waiting 10s
+[workday:broadcom] rate limited (429), waiting 10s
+[workday:cisco] attempt 2/2 failed for https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/San-Jose-California-US/Senior-Software-Engineer--Remote-_2023799: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/San-Jose-California-US/Senior-Software-Engineer--Remote-_2023799
+[workday:cisco] detail fetch failed for /job/San-Jose-California-US/Senior-Software-Engineer--Remote-_2023799: workday:cisco request failed after 2 attempts: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/San-Jose-California-US/Senior-Software-Engineer--Remote-_2023799 -- 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/San-Jose-California-US/Senior-Software-Engineer--Remote-_2023799 -- keeping list fields only
+[workday:cisco] rate limited (429), waiting 10s
+[workday:hpe] rate limited (429), waiting 10s
+[workday:nvidia] attempt 2/2 failed for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer--GPU-Firmware_JR2028136: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer--GPU-Firmware_JR2028136
+[workday:nvidia] detail fetch failed for /job/India-Bengaluru/Senior-System-Software-Engineer--GPU-Firmware_JR2028136: workday:nvidia request failed after 2 attempts: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer--GPU-Firmware_JR2028136 -- 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-System-Software-Engineer--GPU-Firmware_JR2028136 -- keeping list fields only
+[workday:nvidia] rate limited (429), waiting 10s
+[workday:broadcom] rate limited (429), waiting 10s
+[workday:cisco] attempt 2/2 failed for https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Engineer--SRE-_2029076: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Engineer--SRE-_2029076
+[workday:cisco] detail fetch failed for /job/Bangalore-India/Software-Engineer--SRE-_2029076: workday:cisco request failed after 2 attempts: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Engineer--SRE-_2029076 -- 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Engineer--SRE-_2029076 -- keeping list fields only
+[workday:cisco] rate limited (429), waiting 10s
+[workday:nvidia] attempt 2/2 failed for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Pune/Senior-Staff-Site-Reliability-Engineer_JR2024618: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Pune/Senior-Staff-Site-Reliability-Engineer_JR2024618
+[workday:nvidia] detail fetch failed for /job/India-Pune/Senior-Staff-Site-Reliability-Engineer_JR2024618: workday:nvidia request failed after 2 attempts: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Pune/Senior-Staff-Site-Reliability-Engineer_JR2024618 -- 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Pune/Senior-Staff-Site-Reliability-Engineer_JR2024618 -- keeping list fields only
+[workday:nvidia] rate limited (429), waiting 10s
+[workday:hpe] rate limited (429), waiting 10s
+[successfactors] Wipro: 600 jobs fetched (api, location=India, total=5122, 60 with description)
+[workday:hp] rate limited (429), waiting 10s
+[workday:broadcom] rate limited (429), waiting 10s
+[workday:cisco] rate limited (429), waiting 10s
+[workday:nvidia] attempt 2/2 failed for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Pune/Senior-System-Software-Engineer_JR2028521: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Pune/Senior-System-Software-Engineer_JR2028521
+[workday:nvidia] detail fetch failed for /job/India-Pune/Senior-System-Software-Engineer_JR2028521: workday:nvidia request failed after 2 attempts: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Pune/Senior-System-Software-Engineer_JR2028521 -- 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Pune/Senior-System-Software-Engineer_JR2028521 -- keeping list fields only
+[workday:nvidia] rate limited (429), waiting 10s
+[workday:hpe] rate limited (429), waiting 20s
+[workday:hp] rate limited (429), waiting 20s
+[eightfold:microsoft.com] rate limited (429), waiting 10s
+[oracle:CX_45001@eeho] Oracle: 400 jobs fetched (India, scanned 1800 of 3098, 40 with full description)
+[workday:sec] using India location facet (Location_Country, 1 value(s))
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[workday:sec] Samsung: 31 jobs fetched (India, 1 with full description)
+[workday:sonyglobal] no India facet on this site -- fetching unfiltered (capped at 400)
+[workday:sonyglobal] rate limited (429), waiting 10s
+[workday:cisco] rate limited (429), waiting 10s
+[workday:broadcom] rate limited (429), waiting 10s
+[workday:nvidia] rate limited (429), waiting 10s
+[eightfold:microsoft.com] rate limited (429), waiting 10s
+[eightfold:qualcomm.com] rate limited (429), waiting 20s
+[workday:hp] attempt 3/3 failed for https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs: 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs
+[workday:cisco] attempt 2/2 failed for https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027886: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027886
+[workday:cisco] detail fetch failed for /job/Bangalore-India/Software-Engineer_2027886: workday:cisco request failed after 2 attempts: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027886 -- 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Engineer_2027886 -- keeping list fields only
+[workday:sonyglobal] rate limited (429), waiting 10s
+[workday:cisco] rate limited (429), waiting 10s
+[workday:hpe] rate limited (429), waiting 10s
+[workday:nvidia] attempt 2/2 failed for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-DevOps-Engineer_JR2026776: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-DevOps-Engineer_JR2026776
+[workday:nvidia] detail fetch failed for /job/India-Bengaluru/Senior-DevOps-Engineer_JR2026776: workday:nvidia request failed after 2 attempts: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-DevOps-Engineer_JR2026776 -- 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-DevOps-Engineer_JR2026776 -- keeping list fields only
+[workday:nvidia] rate limited (429), waiting 10s
+[workday:broadcom] rate limited (429), waiting 10s
+[eightfold:microsoft.com] rate limited (429), waiting 10s
+[workday:sonyglobal] rate limited (429), waiting 10s
+[workday:hpe] rate limited (429), waiting 10s
+[workday:nvidia] rate limited (429), waiting 10s
+[workday:cisco] rate limited (429), waiting 10s
+[workday:broadcom] Broadcom: 83 jobs fetched (India, 10 with full description)
+[eightfold:microsoft.com] rate limited (429), waiting 20s
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[workday:nvidia] attempt 2/2 failed for https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Forward-Deployed-Architect--Generative-AI_JR2026694-1: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Forward-Deployed-Architect--Generative-AI_JR2026694-1
+[workday:nvidia] detail fetch failed for /job/India-Bengaluru/Senior-Forward-Deployed-Architect--Generative-AI_JR2026694-1: workday:nvidia request failed after 2 attempts: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Forward-Deployed-Architect--Generative-AI_JR2026694-1 -- 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Forward-Deployed-Architect--Generative-AI_JR2026694-1 -- keeping list fields only
+[workday:nvidia] rate limited (429), waiting 10s
+[workday:cisco] attempt 2/2 failed for https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Data-Engineer---8-to-11-years---Bangalore_2031272: 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Data-Engineer---8-to-11-years---Bangalore_2031272
+[workday:cisco] detail fetch failed for /job/Bangalore-India/Software-Data-Engineer---8-to-11-years---Bangalore_2031272: workday:cisco request failed after 2 attempts: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Data-Engineer---8-to-11-years---Bangalore_2031272 -- 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/job/Bangalore-India/Software-Data-Engineer---8-to-11-years---Bangalore_2031272 -- keeping list fields only
+[smartrecruiters] Bosch: 100 jobs fetched
+[workday:cisco] rate limited (429), waiting 10s
+[workday:hpe] rate limited (429), waiting 10s
+[workday:sonyglobal] rate limited (429), waiting 10s
+[workday:nvidia] rate limited (429), waiting 10s
+[workday:cisco] rate limited (429), waiting 10s
+[workday:sonyglobal] Sony: 134 jobs fetched (all locations, 6 with full description)
+[workday:motorolasolutions] using India location facet (locationCountry, 1 value(s))
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[eightfold:ericsson.com] Ericsson: 92 jobs fetched (India, 11 with description)
+[workday:paypal] using India location facet (locations, 6 value(s))
+[workday:hpe] rate limited (429), waiting 10s
+[workday:motorolasolutions] rate limited (429), waiting 10s
+[workday:paypal] rate limited (429), waiting 10s
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[oracle:CX_1@fa-evmr-saasfaprod1] Nokia: 164 jobs fetched (India, scanned 581 of 581, 27 with full description)
+[workday:visa] using India location facet (locationCountry, 1 value(s))
+[workday:motorolasolutions] rate limited (429), waiting 10s
+[workday:cisco] rate limited (429), waiting 10s
+[workday:hpe] rate limited (429), waiting 10s
+[workday:visa] rate limited (429), waiting 10s
+[workday:nvidia] rate limited (429), waiting 10s
+[workday:paypal] PayPal: 28 jobs fetched (India, 17 with full description)
+[workday:mastercard] using India location facet (locations, 6 value(s))
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[workday:nvidia] NVIDIA: 227 jobs fetched (India, 60 with full description)
+[workday:motorolasolutions] rate limited (429), waiting 10s
+[workday:visa] rate limited (429), waiting 10s
+[workday:cisco] rate limited (429), waiting 10s
+[workday:mastercard] rate limited (429), waiting 10s
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[jibe:www.github.careers] GitHub: 108 jobs fetched (location=all, total=108)
+[ashby] OpenAI: 884 jobs fetched
+[workday:motorolasolutions] Motorola Solutions: 44 jobs fetched (India, 23 with full description)
+[workday:accenture] using India location facet (locationCountry, 1 value(s))
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[workday:cisco] Cisco: 379 jobs fetched (India, 60 with full description)
+[workday:mastercard] rate limited (429), waiting 10s
+[eightfold:microsoft.com] Microsoft: 183 jobs fetched (India, 40 with description)
+[workday:dxctechnology] using India location facet (locationCountry, 1 value(s))
+[capgemini] Capgemini: 851 jobs fetched (India, total=851)
+[workday:dxctechnology] rate limited (429), waiting 10s
+[phenom:careers.nttdata.com] NTT DATA: 285 jobs fetched (India, total=285)
+[workday:visa] Visa: 90 jobs fetched (India, 36 with full description)
+[workday:genpact] using India location facet (locations, 52 value(s))
+[workday:mastercard] rate limited (429), waiting 10s
+[workday:dxctechnology] rate limited (429), waiting 20s
+[workday:hpe] Hewlett Packard Enterprise: 311 jobs fetched (India, 60 with full description)
+[successfactors] HCLTech: 600 jobs fetched (api, location=all, total=14199, 10 with description)
+[workday:pwc] using India location facet (locations, 28 value(s))
+[workday:mastercard] Mastercard: 97 jobs fetched (India, 57 with full description)
+[successfactors] EY: 600 jobs fetched (html, location=India, total=3268, 10 with description)
+[oracle:CX_3@ejgk] KPMG: 400 jobs fetched (India, scanned 400 of 554, 26 with full description)
+[lever] Meesho: 60 jobs fetched
+[darwinbox:delhivery] attempt 1/3 failed for https://delhivery.darwinbox.in/ms/candidateapi/job: 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50
+[lever] Paytm: 184 jobs fetched
+[darwinbox:delhivery] attempt 2/3 failed for https://delhivery.darwinbox.in/ms/candidateapi/job: 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50
+[sharechat] ShareChat: 7 jobs fetched
+[eightfold:qualcomm.com] Qualcomm: 400 jobs fetched (India, 40 with description)
+[smartrecruiters] Upstox: 1 jobs fetched
+[smartrecruiters] Unacademy: 3 jobs fetched
+[smartrecruiters] Cars24: 1 jobs fetched
+[ats-pipeline] HP FAILED: workday:hp request failed after 3 attempts: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs -- 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs -- continuing with other companies (its previously-seen jobs will NOT be marked closed this run)
+[darwinbox:delhivery] attempt 3/3 failed for https://delhivery.darwinbox.in/ms/candidateapi/job: 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50
+[urbancompany] Urban Company: 10 jobs fetched
+[workday:nxp] attempt 1/3 failed for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs
+[workday:micron] using India location facet (locations, 7 value(s))
+[workday:nxp] attempt 2/3 failed for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs
+[workday:nxp] attempt 3/3 failed for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs
+[workday:genpact] Genpact: 400 jobs fetched (India, 60 with full description)
+[workday:analogdevices] using India location facet (locationCountry, 1 value(s))
+[workday:analogdevices] rate limited (429), waiting 10s
+[workday:dxctechnology] rate limited (429), waiting 10s
+[workday:micron] rate limited (429), waiting 10s
+[workday:pwc] PwC: 400 jobs fetched (India, 34 with full description)
+[workday:analogdevices] Analog Devices: 65 jobs fetched (India, 5 with full description)
+[workday:marvell] using India location facet (Country, 1 value(s))
+[workday:cadence] using India location facet (Location_Country, 1 value(s))
+[smartrecruiters] PhonePe: 100 jobs fetched
+[workday:amat] using India location facet (Country, 1 value(s))
+[workday:marvell] Marvell: 54 jobs fetched (India, 6 with full description)
+[ashby] Docker: 45 jobs fetched
+[oracle:CX@edbz] Texas Instruments: 112 jobs fetched (India, scanned 876 of 876, 24 with full description)
+[workday:dxctechnology] DXC Technology: 214 jobs fetched (India, 60 with full description)
+[workday:micron] Micron: 311 jobs fetched (India, 15 with full description)
+[govt:isro] ISRO: 118 notices
+[govt:cdac] C-DAC: 7 notices
+[workday:cadence] rate limited (429), waiting 10s
+[workday:amat] Applied Materials: 160 jobs fetched (India, 21 with full description)
+[eightfold:infineon.com] Infineon Technologies: 172 jobs fetched (India, 15 with description)
+[workday:accenture] Accenture: 400 jobs fetched (India, 60 with full description)
+[workday:cadence] Cadence: 209 jobs fetched (India, 40 with full description)
+[ats-pipeline] Delhivery FAILED: darwinbox:delhivery request failed after 3 attempts: https://delhivery.darwinbox.in/ms/candidateapi/job -- 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50 -- continuing with other companies (its previously-seen jobs will NOT be marked closed this run)
+[ats-pipeline] NXP Semiconductors FAILED: workday:nxp request failed after 3 attempts: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- continuing with other companies (its previously-seen jobs will NOT be marked closed this run)
+
+[ats-pipeline] Companies attempted: 86 | Succeeded: 83 | Failed: 3
+  FAILED: HP -- workday:hp request failed after 3 attempts: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs -- 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs
+  FAILED: Delhivery -- darwinbox:delhivery request failed after 3 attempts: https://delhivery.darwinbox.in/ms/candidateapi/job -- 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50
+  FAILED: NXP Semiconductors -- workday:nxp request failed after 3 attempts: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs
+[ats-pipeline] India/Remote-India jobs: 41217 | Top matches (score >= threshold): 481
+     87  Cisco: Software Engineer (Bangalore, India)
+     84  Amazon: Applied Scientist I, Print On Demand Science (Bengaluru, Karnataka, IND)
+     84  Infosys: Python ML_GenAI Engineers (Chennai, India)
+     83  Cisco: Software Engineer (Bangalore, India)
+     82  Amazon: Applied Scientist, Print On Demand Science (Bengaluru, Karnataka, IND)
+     80  Hewlett Packard Enterprise: AI Data Foundation Research Engineer (Bengaluru, Karnātaka, India)
+     80  Infineon Technologies: Junior Software Developer (Contract) (Bangalore)
+     80  Infineon Technologies: Junior Software Developer (Contract) (Bangalore)
+     80  Infosys: RGM - Data Scientist (Bangalore, India)
+     80  Infosys: AI/ML/GEN AI Engineer (Bangalore, India)
+[ats-pipeline] Status breakdown: {'UNCHANGED': 19862, 'NEW': 26, 'UPDATED': 65, 'CLOSED': 60525}
+
+[ats-pipeline] {'total': 80478, 'top_matches': 481, 'india': 12369, 'new': 26, 'fresher': 6144, 'internships': 843, 'cse': 4259, 'closing_soon': 0}
+[ats-pipeline] Written: output/ats_jobs.xlsx, output/ats_jobs.json
+[ats-pipeline] finished in 494s
