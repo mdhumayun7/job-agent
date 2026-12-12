@@ -1,0 +1,151 @@
+[greenhouse] Discord: 28 jobs fetched
+[greenhouse] Lyft: 147 jobs fetched
+[greenhouse] Coinbase: 244 jobs fetched
+[greenhouse] Pinterest: 131 jobs fetched
+[greenhouse] Robinhood: 188 jobs fetched
+[greenhouse] Airbnb: 179 jobs fetched
+[greenhouse] Stripe: 733 jobs fetched
+[greenhouse] Instacart: 109 jobs fetched
+[workday:postman] using India location facet (locations, 2 value(s))
+[greenhouse] Razorpay: 20 jobs fetched
+[lever] CRED: 6 jobs fetched
+[greenhouse] Groww: 11 jobs fetched
+[workday:browserstack] using India location facet (locations, 4 value(s))
+[greenhouse] InMobi: 68 jobs fetched
+[greenhouse] GitLab: 229 jobs fetched
+[workday:postman] Postman: 18 jobs fetched (India, 3 with full description)
+[greenhouse] Cloudflare: 553 jobs fetched
+[ashby] Confluent: 0 jobs fetched
+[ashby] Snowflake: 410 jobs fetched
+[greenhouse] MongoDB: 450 jobs fetched
+[greenhouse] Databricks: 802 jobs fetched
+[greenhouse] Anthropic: 716 jobs fetched
+[workable] Hugging Face: 7 jobs fetched
+[greenhouse] Datadog: 405 jobs fetched
+[workday:browserstack] BrowserStack: 32 jobs fetched (India, 2 with full description)
+[atlassian] Atlassian: 202 jobs fetched
+[greenhouse] Elastic: 347 jobs fetched
+[workday:nvidia] using India location facet (locationHierarchy1, 1 value(s))
+[infosys] Infosys: 997 jobs fetched
+[makemytrip] MakeMyTrip: 51 jobs fetched
+[workday:intel] using India location facet (locations, 2 value(s))
+[eightfold:microsoft.com] rate limited (429), waiting 10s
+[amazon] Amazon: 600 jobs fetched (country=IND, total available=1961)
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[eightfold:microsoft.com] rate limited (429), waiting 10s
+[workday:intel] Intel: 108 jobs fetched (India, 12 with full description)
+[workday:cisco] using India location facet (locations, 12 value(s))
+[jibe:careers.amd.com] AMD: 230 jobs fetched (location=India, total=230)
+[ibm] IBM: 1500 jobs fetched (India, total=3110)
+[workday:salesforce] using India location facet (CF_-_REC_-_LRV_-_Job_Posting_Anchor_-_Country_from_Job_Posting_Location_Extended, 1 value(s))
+[eightfold:microsoft.com] rate limited (429), waiting 20s
+[smartrecruiters] Freshworks: 100 jobs fetched
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[workday:adobe] using India location facet (locationCountry, 1 value(s))
+[workday:salesforce] Salesforce: 98 jobs fetched (India, 5 with full description)
+[smartrecruiters] ServiceNow: 2 jobs fetched
+[workday:broadcom] using India location facet (locations, 5 value(s))
+[workday:adobe] Adobe: 60 jobs fetched (India, 6 with full description)
+[workday:redhat] using India location facet (a, 1 value(s))
+[workday:redhat] Red Hat: 7 jobs fetched (India, 0 with full description)
+[workday:broadcom] Broadcom: 78 jobs fetched (India, 11 with full description)
+[workday:hpe] using India location facet (locations, 41 value(s))
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[eightfold:microsoft.com] rate limited (429), waiting 10s
+[eightfold:qualcomm.com] rate limited (429), waiting 20s
+[eightfold:microsoft.com] rate limited (429), waiting 20s
+[oracle:CX_1001@enterpriseplatform] Dell Technologies: 87 jobs fetched (India, scanned 696 of 696, 20 with full description)
+[workday:hp] using India location facet (Location_Country, 1 value(s))
+[workday:cisco] Cisco: 386 jobs fetched (India, 60 with full description)
+[workday:sec] using India location facet (Location_Country, 1 value(s))
+[workday:nvidia] NVIDIA: 227 jobs fetched (India, 60 with full description)
+[workday:sonyglobal] no India facet on this site -- fetching unfiltered (capped at 400)
+[workday:sec] Samsung: 31 jobs fetched (India, 1 with full description)
+[eightfold:microsoft.com] rate limited (429), waiting 30s
+[workday:hp] HP: 98 jobs fetched (India, 24 with full description)
+[workday:sonyglobal] Sony: 133 jobs fetched (all locations, 6 with full description)
+[successfactors] Wipro: 600 jobs fetched (api, location=India, total=5075, 60 with description)
+[workday:motorolasolutions] using India location facet (locationCountry, 1 value(s))
+[oracle:CX_45001@eeho] Oracle: 400 jobs fetched (India, scanned 2100 of 3279, 40 with full description)
+[workday:paypal] using India location facet (locations, 5 value(s))
+[smartrecruiters] Bosch: 100 jobs fetched
+[workday:visa] using India location facet (locationCountry, 1 value(s))
+[eightfold:microsoft.com] rate limited (429), waiting 40s
+[workday:hpe] Hewlett Packard Enterprise: 304 jobs fetched (India, 60 with full description)
+[workday:mastercard] using India location facet (locations, 6 value(s))
+[workday:paypal] PayPal: 28 jobs fetched (India, 16 with full description)
+[workday:motorolasolutions] Motorola Solutions: 46 jobs fetched (India, 26 with full description)
+[ashby] OpenAI: 905 jobs fetched
+[jibe:www.github.careers] GitHub: 96 jobs fetched (location=all, total=96)
+[workday:accenture] using India location facet (locationCountry, 1 value(s))
+[eightfold:ericsson.com] Ericsson: 115 jobs fetched (India, 17 with description)
+[oracle:CX_1@fa-evmr-saasfaprod1] Nokia: 185 jobs fetched (India, scanned 624 of 624, 31 with full description)
+[workday:dxctechnology] using India location facet (locationCountry, 1 value(s))
+[capgemini] Capgemini: 881 jobs fetched (India, total=881)
+[phenom:careers.nttdata.com] NTT DATA: 500 jobs fetched (India, total=804)
+[workday:genpact] using India location facet (locations, 54 value(s))
+[workday:visa] Visa: 87 jobs fetched (India, 39 with full description)
+[eightfold:microsoft.com] attempt 5/5 failed for https://apply.careers.microsoft.com/api/pcsx/search: 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=India&start=120
+[ats-pipeline] Microsoft FAILED: eightfold:microsoft.com request failed after 5 attempts: https://apply.careers.microsoft.com/api/pcsx/search -- 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=India&start=120 -- continuing with other companies (its previously-seen jobs will NOT be marked closed this run)
+[eightfold:qualcomm.com] Qualcomm: 355 jobs fetched (India, 40 with description)
+[workday:pwc] using India location facet (locations, 29 value(s))
+[workday:mastercard] Mastercard: 110 jobs fetched (India, 56 with full description)
+[lever] Meesho: 62 jobs fetched
+[successfactors] HCLTech: 600 jobs fetched (api, location=all, total=13968, 11 with description)
+[lever] Paytm: 190 jobs fetched
+[darwinbox:delhivery] attempt 1/3 failed for https://delhivery.darwinbox.in/ms/candidateapi/job: 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50
+[darwinbox:delhivery] attempt 2/3 failed for https://delhivery.darwinbox.in/ms/candidateapi/job: 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50
+[workday:dxctechnology] DXC Technology: 176 jobs fetched (India, 58 with full description)
+[oracle:CX_3@ejgk] KPMG: 400 jobs fetched (India, scanned 400 of 615, 22 with full description)
+[darwinbox:delhivery] attempt 3/3 failed for https://delhivery.darwinbox.in/ms/candidateapi/job: 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50
+[smartrecruiters] Upstox: 1 jobs fetched
+[sharechat] ShareChat: 7 jobs fetched
+[smartrecruiters] Unacademy: 3 jobs fetched
+[smartrecruiters] Cars24: 1 jobs fetched
+[workday:micron] using India location facet (locations, 7 value(s))
+[urbancompany] Urban Company: 10 jobs fetched
+[workday:nxp] attempt 1/3 failed for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs
+[workday:nxp] attempt 2/3 failed for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs
+[workday:nxp] attempt 3/3 failed for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs
+[workday:analogdevices] using India location facet (locationCountry, 1 value(s))
+[successfactors] EY: 600 jobs fetched (html, location=India, total=3292, 13 with description)
+[workday:analogdevices] Analog Devices: 62 jobs fetched (India, 6 with full description)
+[workday:marvell] using India location facet (Country, 1 value(s))
+[workday:marvell] Marvell: 53 jobs fetched (India, 6 with full description)
+[workday:cadence] using India location facet (Location_Country, 1 value(s))
+[workday:micron] Micron: 339 jobs fetched (India, 17 with full description)
+[workday:amat] using India location facet (Country, 1 value(s))
+[oracle:CX@edbz] Texas Instruments: 115 jobs fetched (India, scanned 853 of 853, 22 with full description)
+[ashby] Docker: 37 jobs fetched
+[govt:cdac] C-DAC: 7 notices
+[workday:genpact] Genpact: 400 jobs fetched (India, 60 with full description)
+[govt:isro] ISRO: 118 notices
+[smartrecruiters] PhonePe: 100 jobs fetched
+[eightfold:infineon.com] Infineon Technologies: 164 jobs fetched (India, 14 with description)
+[workday:pwc] PwC: 400 jobs fetched (India, 32 with full description)
+[workday:amat] Applied Materials: 174 jobs fetched (India, 21 with full description)
+[workday:cadence] Cadence: 226 jobs fetched (India, 40 with full description)
+[workday:accenture] Accenture: 400 jobs fetched (India, 56 with full description)
+[ats-pipeline] Delhivery FAILED: darwinbox:delhivery request failed after 3 attempts: https://delhivery.darwinbox.in/ms/candidateapi/job -- 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50 -- continuing with other companies (its previously-seen jobs will NOT be marked closed this run)
+[ats-pipeline] NXP Semiconductors FAILED: workday:nxp request failed after 3 attempts: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- continuing with other companies (its previously-seen jobs will NOT be marked closed this run)
+
+[ats-pipeline] Companies attempted: 86 | Succeeded: 83 | Failed: 3
+  FAILED: Microsoft -- eightfold:microsoft.com request failed after 5 attempts: https://apply.careers.microsoft.com/api/pcsx/search -- 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=India&start=120
+  FAILED: Delhivery -- darwinbox:delhivery request failed after 3 attempts: https://delhivery.darwinbox.in/ms/candidateapi/job -- 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50
+  FAILED: NXP Semiconductors -- workday:nxp request failed after 3 attempts: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs
+[ats-pipeline] India/Remote-India jobs: 44113 | Top matches (score >= threshold): 455
+     88  Cisco: Software Engineer (Bangalore, India)
+     87  Cisco: Junior Software Engineer – System QA (Bangalore, India)
+     85  Cisco: Junior Software Engineer – System QA (Bangalore, India)
+     85  HP: AI & Ml Engineer (Bengaluru, Karnataka, India)
+     85  HP: AI & Ml Engineer (Bengaluru, Karnataka, India)
+     85  HP: AI & Ml Engineer (Bengaluru, Karnataka, India)
+     85  HP: AI & Ml Engineer (Bengaluru, Karnataka, India)
+     85  HP: AI & Ml Engineer (Bengaluru, Karnataka, India)
+     85  HP: AI and Ml Engineer (Bengaluru, Karnataka, India)
+     85  HP: Machine Learning Engineer (Bengaluru, Karnataka, India)
+[ats-pipeline] Status breakdown: {'UNCHANGED': 19917, 'NEW': 210, 'UPDATED': 58, 'CLOSED': 66726}
+
+[ats-pipeline] {'total': 86911, 'top_matches': 455, 'india': 12585, 'new': 210, 'fresher': 7237, 'internships': 910, 'cse': 4121, 'closing_soon': 1}
+[ats-pipeline] Written: output/ats_jobs.xlsx, output/ats_jobs.json
+[ats-pipeline] finished in 423s
