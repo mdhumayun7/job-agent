@@ -1,12 +1,6 @@
 {
  "AMD": [
   {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 229,
-   "ok": true,
-   "seconds": 19.9
-  },
-  {
    "at": "2026-12-13T01:28+00:00",
    "count": 229,
    "ok": true,
@@ -84,15 +78,16 @@
    "error": "jibe:careers.amd.com request failed after 3 attempts: https://careers.amd.com/api/jobs -- HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false&location=India (Caused by ConnectTimeoutError(<HTTPSConnec",
    "ok": false,
    "seconds": 184.9
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 0,
+   "error": "jibe:careers.amd.com request failed after 3 attempts: https://careers.amd.com/api/jobs -- HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false&location=India (Caused by ConnectTimeoutError(<HTTPSConnec",
+   "ok": false,
+   "seconds": 185.0
   }
  ],
  "Accenture": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 400,
-   "ok": true,
-   "seconds": 132.8
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 400,
@@ -170,15 +165,15 @@
    "count": 400,
    "ok": true,
    "seconds": 146.8
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 400,
+   "ok": true,
+   "seconds": 141.7
   }
  ],
  "Adobe": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 59,
-   "ok": true,
-   "seconds": 8.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 59,
@@ -256,15 +251,15 @@
    "count": 56,
    "ok": true,
    "seconds": 7.1
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 57,
+   "ok": true,
+   "seconds": 6.8
   }
  ],
  "Airbnb": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 179,
-   "ok": true,
-   "seconds": 0.3
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 179,
@@ -342,15 +337,15 @@
    "count": 179,
    "ok": true,
    "seconds": 0.3
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 180,
+   "ok": true,
+   "seconds": 0.4
   }
  ],
  "Amazon": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 600,
-   "ok": true,
-   "seconds": 11.1
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 600,
@@ -428,15 +423,15 @@
    "count": 600,
    "ok": true,
    "seconds": 10.6
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 600,
+   "ok": true,
+   "seconds": 12.0
   }
  ],
  "Analog Devices": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 62,
-   "ok": true,
-   "seconds": 8.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 62,
@@ -514,15 +509,15 @@
    "count": 64,
    "ok": true,
    "seconds": 8.0
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 64,
+   "ok": true,
+   "seconds": 7.4
   }
  ],
  "Anthropic": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 718,
-   "ok": true,
-   "seconds": 6.8
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 718,
@@ -600,15 +595,15 @@
    "count": 721,
    "ok": true,
    "seconds": 6.4
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 720,
+   "ok": true,
+   "seconds": 5.9
   }
  ],
  "Applied Materials": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 174,
-   "ok": true,
-   "seconds": 27.7
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 174,
@@ -686,15 +681,15 @@
    "count": 186,
    "ok": true,
    "seconds": 25.9
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 189,
+   "ok": true,
+   "seconds": 42.5
   }
  ],
  "Atlassian": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 202,
-   "ok": true,
-   "seconds": 1.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 202,
@@ -772,15 +767,15 @@
    "count": 0,
    "ok": true,
    "seconds": 0.3
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 0,
+   "ok": true,
+   "seconds": 0.2
   }
  ],
  "Bosch": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 100,
-   "ok": true,
-   "seconds": 29.4
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 100,
@@ -858,15 +853,15 @@
    "count": 100,
    "ok": true,
    "seconds": 27.0
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 100,
+   "ok": true,
+   "seconds": 30.4
   }
  ],
  "Broadcom": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 78,
-   "ok": true,
-   "seconds": 12.4
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 78,
@@ -944,15 +939,15 @@
    "count": 75,
    "ok": true,
    "seconds": 10.8
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 74,
+   "ok": true,
+   "seconds": 19.8
   }
  ],
  "BrowserStack": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 19,
-   "ok": true,
-   "seconds": 4.3
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 19,
@@ -1030,15 +1025,15 @@
    "count": 24,
    "ok": true,
    "seconds": 5.9
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 24,
+   "ok": true,
+   "seconds": 6.1
   }
  ],
  "C-DAC": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 7,
-   "ok": true,
-   "seconds": 2.6
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 7,
@@ -1116,15 +1111,15 @@
    "count": 7,
    "ok": true,
    "seconds": 4.0
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 7,
+   "ok": true,
+   "seconds": 4.8
   }
  ],
  "CRED": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 6,
-   "ok": true,
-   "seconds": 0.4
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 6,
@@ -1202,15 +1197,15 @@
    "count": 13,
    "ok": true,
    "seconds": 0.5
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 14,
+   "ok": true,
+   "seconds": 0.6
   }
  ],
  "Cadence": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 225,
-   "ok": true,
-   "seconds": 40.5
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 225,
@@ -1288,15 +1283,15 @@
    "count": 222,
    "ok": true,
    "seconds": 40.0
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 222,
+   "ok": true,
+   "seconds": 52.1
   }
  ],
  "Capgemini": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 882,
-   "ok": true,
-   "seconds": 8.8
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 869,
@@ -1374,15 +1369,15 @@
    "count": 888,
    "ok": true,
    "seconds": 6.1
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 886,
+   "ok": true,
+   "seconds": 6.4
   }
  ],
  "Cars24": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 1,
-   "ok": true,
-   "seconds": 0.6
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 1,
@@ -1460,15 +1455,15 @@
    "count": 1,
    "ok": true,
    "seconds": 0.5
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 1,
+   "ok": true,
+   "seconds": 0.5
   }
  ],
  "Cisco": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 385,
-   "ok": true,
-   "seconds": 55.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 390,
@@ -1546,15 +1541,15 @@
    "count": 376,
    "ok": true,
    "seconds": 57.6
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 370,
+   "ok": true,
+   "seconds": 58.7
   }
  ],
  "Cloudflare": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 551,
-   "ok": true,
-   "seconds": 2.9
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 551,
@@ -1632,15 +1627,15 @@
    "count": 554,
    "ok": true,
    "seconds": 1.9
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 557,
+   "ok": true,
+   "seconds": 3.6
   }
  ],
  "Coinbase": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 245,
-   "ok": true,
-   "seconds": 0.3
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 245,
@@ -1718,15 +1713,15 @@
    "count": 223,
    "ok": true,
    "seconds": 0.4
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 223,
+   "ok": true,
+   "seconds": 0.4
   }
  ],
  "Confluent": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 0,
-   "ok": true,
-   "seconds": 0.1
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 0,
@@ -1804,15 +1799,15 @@
    "count": 0,
    "ok": true,
    "seconds": 0.1
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 0,
+   "ok": true,
+   "seconds": 0.1
   }
  ],
  "DXC Technology": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 176,
-   "ok": true,
-   "seconds": 48.7
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 176,
@@ -1890,15 +1885,15 @@
    "count": 188,
    "ok": true,
    "seconds": 49.3
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 187,
+   "ok": true,
+   "seconds": 49.5
   }
  ],
  "Databricks": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 802,
-   "ok": true,
-   "seconds": 5.7
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 802,
@@ -1976,15 +1971,15 @@
    "count": 762,
    "ok": true,
    "seconds": 4.0
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 751,
+   "ok": true,
+   "seconds": 5.0
   }
  ],
  "Datadog": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 405,
-   "ok": true,
-   "seconds": 3.9
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 405,
@@ -2062,16 +2057,15 @@
    "count": 404,
    "ok": true,
    "seconds": 2.8
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 402,
+   "ok": true,
+   "seconds": 3.5
   }
  ],
  "Delhivery": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 0,
-   "error": "darwinbox:delhivery request failed after 3 attempts: https://delhivery.darwinbox.in/ms/candidateapi/job -- 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50",
-   "ok": false,
-   "seconds": 4.7
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 0,
@@ -2162,15 +2156,16 @@
    "error": "darwinbox:delhivery request failed after 3 attempts: https://delhivery.darwinbox.in/ms/candidateapi/job -- 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50",
    "ok": false,
    "seconds": 4.9
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 0,
+   "error": "darwinbox:delhivery request failed after 3 attempts: https://delhivery.darwinbox.in/ms/candidateapi/job -- 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50",
+   "ok": false,
+   "seconds": 4.8
   }
  ],
  "Dell Technologies": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 86,
-   "ok": true,
-   "seconds": 24.4
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 86,
@@ -2248,15 +2243,15 @@
    "count": 60,
    "ok": true,
    "seconds": 24.5
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 69,
+   "ok": true,
+   "seconds": 23.9
   }
  ],
  "Discord": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 28,
-   "ok": true,
-   "seconds": 0.1
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 28,
@@ -2334,15 +2329,15 @@
    "count": 24,
    "ok": true,
    "seconds": 0.2
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 24,
+   "ok": true,
+   "seconds": 0.2
   }
  ],
  "Docker": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 37,
-   "ok": true,
-   "seconds": 0.1
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 37,
@@ -2420,15 +2415,15 @@
    "count": 28,
    "ok": true,
    "seconds": 0.1
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 28,
+   "ok": true,
+   "seconds": 0.1
   }
  ],
  "EY": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 600,
-   "ok": true,
-   "seconds": 38.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 600,
@@ -2506,15 +2501,15 @@
    "count": 600,
    "ok": true,
    "seconds": 29.5
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 600,
+   "ok": true,
+   "seconds": 43.7
   }
  ],
  "Elastic": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 347,
-   "ok": true,
-   "seconds": 4.3
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 347,
@@ -2592,15 +2587,15 @@
    "count": 311,
    "ok": true,
    "seconds": 2.3
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 310,
+   "ok": true,
+   "seconds": 3.2
   }
  ],
  "Ericsson": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 100,
-   "ok": true,
-   "seconds": 31.9
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 100,
@@ -2678,15 +2673,15 @@
    "count": 110,
    "ok": true,
    "seconds": 28.6
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 109,
+   "ok": true,
+   "seconds": 22.8
   }
  ],
  "Freshworks": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 100,
-   "ok": true,
-   "seconds": 33.3
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 100,
@@ -2764,15 +2759,15 @@
    "count": 100,
    "ok": true,
    "seconds": 31.1
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 100,
+   "ok": true,
+   "seconds": 32.9
   }
  ],
  "Genpact": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 400,
-   "ok": true,
-   "seconds": 56.8
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 400,
@@ -2850,15 +2845,15 @@
    "count": 400,
    "ok": true,
    "seconds": 52.0
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 400,
+   "ok": true,
+   "seconds": 56.2
   }
  ],
  "GitHub": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 95,
-   "ok": true,
-   "seconds": 6.9
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 95,
@@ -2937,15 +2932,16 @@
    "error": "jibe:www.github.careers request failed after 3 attempts: https://www.github.careers/api/jobs -- HTTPSConnectionPool(host='www.github.careers', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(h",
    "ok": false,
    "seconds": 185.7
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 0,
+   "error": "jibe:www.github.careers request failed after 3 attempts: https://www.github.careers/api/jobs -- HTTPSConnectionPool(host='www.github.careers', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(h",
+   "ok": false,
+   "seconds": 185.3
   }
  ],
  "GitLab": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 229,
-   "ok": true,
-   "seconds": 0.6
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 229,
@@ -3023,15 +3019,15 @@
    "count": 233,
    "ok": true,
    "seconds": 0.6
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 234,
+   "ok": true,
+   "seconds": 2.1
   }
  ],
  "Groww": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 11,
-   "ok": true,
-   "seconds": 0.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 11,
@@ -3109,15 +3105,15 @@
    "count": 11,
    "ok": true,
    "seconds": 0.3
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 10,
+   "ok": true,
+   "seconds": 0.2
   }
  ],
  "HCLTech": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 600,
-   "ok": true,
-   "seconds": 50.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 600,
@@ -3195,15 +3191,15 @@
    "count": 600,
    "ok": true,
    "seconds": 44.7
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 600,
+   "ok": true,
+   "seconds": 46.7
   }
  ],
  "HP": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 98,
-   "ok": true,
-   "seconds": 21.1
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 98,
@@ -3281,15 +3277,15 @@
    "count": 82,
    "ok": true,
    "seconds": 12.1
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 86,
+   "ok": true,
+   "seconds": 13.2
   }
  ],
  "Hewlett Packard Enterprise": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 304,
-   "ok": true,
-   "seconds": 70.0
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 304,
@@ -3367,15 +3363,15 @@
    "count": 291,
    "ok": true,
    "seconds": 70.1
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 285,
+   "ok": true,
+   "seconds": 83.4
   }
  ],
  "Hugging Face": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 7,
-   "ok": true,
-   "seconds": 0.3
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 7,
@@ -3453,15 +3449,15 @@
    "count": 7,
    "ok": true,
    "seconds": 0.2
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 5,
+   "ok": true,
+   "seconds": 0.2
   }
  ],
  "IBM": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 1500,
-   "ok": true,
-   "seconds": 19.0
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 1500,
@@ -3539,15 +3535,15 @@
    "count": 1500,
    "ok": true,
    "seconds": 10.6
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 1500,
+   "ok": true,
+   "seconds": 10.9
   }
  ],
  "ISRO": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 118,
-   "ok": true,
-   "seconds": 2.1
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 118,
@@ -3625,15 +3621,15 @@
    "count": 118,
    "ok": true,
    "seconds": 0.5
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 118,
+   "ok": true,
+   "seconds": 2.4
   }
  ],
  "InMobi": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 68,
-   "ok": true,
-   "seconds": 1.0
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 68,
@@ -3711,15 +3707,15 @@
    "count": 57,
    "ok": true,
    "seconds": 0.7
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 57,
+   "ok": true,
+   "seconds": 0.9
   }
  ],
  "Infineon Technologies": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 164,
-   "ok": true,
-   "seconds": 41.3
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 164,
@@ -3797,15 +3793,15 @@
    "count": 170,
    "ok": true,
    "seconds": 40.8
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 166,
+   "ok": true,
+   "seconds": 39.5
   }
  ],
  "Infosys": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 997,
-   "ok": true,
-   "seconds": 2.8
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 997,
@@ -3883,15 +3879,15 @@
    "count": 1018,
    "ok": true,
    "seconds": 4.1
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 1029,
+   "ok": true,
+   "seconds": 3.6
   }
  ],
  "Instacart": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 109,
-   "ok": true,
-   "seconds": 0.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 109,
@@ -3969,15 +3965,15 @@
    "count": 89,
    "ok": true,
    "seconds": 0.2
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 89,
+   "ok": true,
+   "seconds": 0.2
   }
  ],
  "Intel": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 108,
-   "ok": true,
-   "seconds": 16.9
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 108,
@@ -4055,15 +4051,15 @@
    "count": 84,
    "ok": true,
    "seconds": 10.8
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 84,
+   "ok": true,
+   "seconds": 12.1
   }
  ],
  "KPMG": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 400,
-   "ok": true,
-   "seconds": 22.8
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 400,
@@ -4141,15 +4137,15 @@
    "count": 400,
    "ok": true,
    "seconds": 17.0
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 400,
+   "ok": true,
+   "seconds": 17.4
   }
  ],
  "Lyft": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 147,
-   "ok": true,
-   "seconds": 0.4
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 147,
@@ -4227,15 +4223,15 @@
    "count": 148,
    "ok": true,
    "seconds": 0.4
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 148,
+   "ok": true,
+   "seconds": 0.4
   }
  ],
  "MakeMyTrip": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 51,
-   "ok": true,
-   "seconds": 3.3
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 51,
@@ -4313,15 +4309,15 @@
    "count": 57,
    "ok": true,
    "seconds": 2.6
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 57,
+   "ok": true,
+   "seconds": 3.7
   }
  ],
  "Marvell": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 52,
-   "ok": true,
-   "seconds": 6.6
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 52,
@@ -4399,15 +4395,15 @@
    "count": 49,
    "ok": true,
    "seconds": 5.2
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 50,
+   "ok": true,
+   "seconds": 5.1
   }
  ],
  "Mastercard": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 108,
-   "ok": true,
-   "seconds": 55.1
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 108,
@@ -4485,15 +4481,15 @@
    "count": 86,
    "ok": true,
    "seconds": 36.4
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 90,
+   "ok": true,
+   "seconds": 40.8
   }
  ],
  "Meesho": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 62,
-   "ok": true,
-   "seconds": 0.3
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 62,
@@ -4571,15 +4567,15 @@
    "count": 63,
    "ok": true,
    "seconds": 0.8
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 64,
+   "ok": true,
+   "seconds": 0.6
   }
  ],
  "Micron": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 339,
-   "ok": true,
-   "seconds": 24.5
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 339,
@@ -4657,15 +4653,15 @@
    "count": 340,
    "ok": true,
    "seconds": 27.8
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 337,
+   "ok": true,
+   "seconds": 27.2
   }
  ],
  "Microsoft": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 194,
-   "ok": true,
-   "seconds": 234.7
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 194,
@@ -4745,15 +4741,16 @@
    "count": 194,
    "ok": true,
    "seconds": 278.7
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 0,
+   "error": "eightfold:microsoft.com request failed after 5 attempts: https://apply.careers.microsoft.com/api/pcsx/search -- 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=&location=India&start=0",
+   "ok": false,
+   "seconds": 102.0
   }
  ],
  "MongoDB": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 450,
-   "ok": true,
-   "seconds": 2.7
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 450,
@@ -4831,15 +4828,15 @@
    "count": 449,
    "ok": true,
    "seconds": 2.7
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 450,
+   "ok": true,
+   "seconds": 3.0
   }
  ],
  "Motorola Solutions": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 46,
-   "ok": true,
-   "seconds": 20.6
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 46,
@@ -4917,15 +4914,15 @@
    "count": 52,
    "ok": true,
    "seconds": 22.5
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 50,
+   "ok": true,
+   "seconds": 22.9
   }
  ],
  "NTT DATA": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 500,
-   "ok": true,
-   "seconds": 10.9
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 500,
@@ -5003,15 +5000,15 @@
    "count": 500,
    "ok": true,
    "seconds": 9.9
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 500,
+   "ok": true,
+   "seconds": 10.5
   }
  ],
  "NVIDIA": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 227,
-   "ok": true,
-   "seconds": 62.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 227,
@@ -5089,16 +5086,15 @@
    "count": 224,
    "ok": true,
    "seconds": 62.6
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 223,
+   "ok": true,
+   "seconds": 80.9
   }
  ],
  "NXP Semiconductors": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 0,
-   "error": "workday:nxp request failed after 3 attempts: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
-   "ok": false,
-   "seconds": 6.3
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 0,
@@ -5189,15 +5185,16 @@
    "error": "workday:nxp request failed after 3 attempts: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "ok": false,
    "seconds": 6.0
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 0,
+   "error": "workday:nxp request failed after 3 attempts: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "ok": false,
+   "seconds": 6.0
   }
  ],
  "Nokia": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 195,
-   "ok": true,
-   "seconds": 39.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 191,
@@ -5275,15 +5272,15 @@
    "count": 191,
    "ok": true,
    "seconds": 36.2
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 208,
+   "ok": true,
+   "seconds": 42.9
   }
  ],
  "OpenAI": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 905,
-   "ok": true,
-   "seconds": 0.4
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 904,
@@ -5361,15 +5358,15 @@
    "count": 886,
    "ok": true,
    "seconds": 0.4
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 891,
+   "ok": true,
+   "seconds": 0.4
   }
  ],
  "Oracle": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 400,
-   "ok": true,
-   "seconds": 84.4
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 400,
@@ -5447,15 +5444,15 @@
    "count": 400,
    "ok": true,
    "seconds": 105.4
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 400,
+   "ok": true,
+   "seconds": 98.3
   }
  ],
  "PayPal": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 29,
-   "ok": true,
-   "seconds": 15.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 29,
@@ -5533,15 +5530,15 @@
    "count": 42,
    "ok": true,
    "seconds": 21.5
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 48,
+   "ok": true,
+   "seconds": 26.8
   }
  ],
  "Paytm": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 190,
-   "ok": true,
-   "seconds": 0.4
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 190,
@@ -5619,15 +5616,15 @@
    "count": 186,
    "ok": true,
    "seconds": 0.7
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 188,
+   "ok": true,
+   "seconds": 2.6
   }
  ],
  "PhonePe": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 100,
-   "ok": true,
-   "seconds": 46.7
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 100,
@@ -5705,15 +5702,15 @@
    "count": 100,
    "ok": true,
    "seconds": 46.2
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 100,
+   "ok": true,
+   "seconds": 44.8
   }
  ],
  "Pinterest": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 130,
-   "ok": true,
-   "seconds": 0.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 130,
@@ -5791,15 +5788,15 @@
    "count": 130,
    "ok": true,
    "seconds": 0.5
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 131,
+   "ok": true,
+   "seconds": 0.3
   }
  ],
  "Postman": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 18,
-   "ok": true,
-   "seconds": 2.9
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 18,
@@ -5877,15 +5874,15 @@
    "count": 18,
    "ok": true,
    "seconds": 2.1
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 18,
+   "ok": true,
+   "seconds": 2.1
   }
  ],
  "PwC": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 400,
-   "ok": true,
-   "seconds": 65.5
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 400,
@@ -5963,15 +5960,15 @@
    "count": 400,
    "ok": true,
    "seconds": 52.5
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 400,
+   "ok": true,
+   "seconds": 54.5
   }
  ],
  "Qualcomm": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 400,
-   "ok": true,
-   "seconds": 118.3
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 400,
@@ -6049,15 +6046,15 @@
    "count": 400,
    "ok": true,
    "seconds": 142.4
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 400,
+   "ok": true,
+   "seconds": 152.5
   }
  ],
  "Razorpay": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 20,
-   "ok": true,
-   "seconds": 0.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 20,
@@ -6135,15 +6132,15 @@
    "count": 25,
    "ok": true,
    "seconds": 0.4
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 26,
+   "ok": true,
+   "seconds": 0.5
   }
  ],
  "Red Hat": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 6,
-   "ok": true,
-   "seconds": 1.4
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 6,
@@ -6221,15 +6218,15 @@
    "count": 8,
    "ok": true,
    "seconds": 2.6
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 8,
+   "ok": true,
+   "seconds": 2.8
   }
  ],
  "Robinhood": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 188,
-   "ok": true,
-   "seconds": 0.3
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 188,
@@ -6307,15 +6304,15 @@
    "count": 214,
    "ok": true,
    "seconds": 0.4
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 214,
+   "ok": true,
+   "seconds": 0.5
   }
  ],
  "Salesforce": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 96,
-   "ok": true,
-   "seconds": 8.1
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 96,
@@ -6393,15 +6390,15 @@
    "count": 86,
    "ok": true,
    "seconds": 7.9
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 87,
+   "ok": true,
+   "seconds": 9.4
   }
  ],
  "Samsung": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 31,
-   "ok": true,
-   "seconds": 5.3
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 31,
@@ -6479,15 +6476,15 @@
    "count": 31,
    "ok": true,
    "seconds": 4.9
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 31,
+   "ok": true,
+   "seconds": 5.1
   }
  ],
  "ServiceNow": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 2,
-   "ok": true,
-   "seconds": 1.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 2,
@@ -6565,15 +6562,15 @@
    "count": 1,
    "ok": true,
    "seconds": 0.5
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 1,
+   "ok": true,
+   "seconds": 0.6
   }
  ],
  "ShareChat": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 7,
-   "ok": true,
-   "seconds": 0.4
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 7,
@@ -6651,15 +6648,15 @@
    "count": 14,
    "ok": true,
    "seconds": 1.3
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 14,
+   "ok": true,
+   "seconds": 2.0
   }
  ],
  "Snowflake": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 411,
-   "ok": true,
-   "seconds": 2.5
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 411,
@@ -6737,15 +6734,15 @@
    "count": 405,
    "ok": true,
    "seconds": 2.9
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 403,
+   "ok": true,
+   "seconds": 2.1
   }
  ],
  "Sony": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 133,
-   "ok": true,
-   "seconds": 10.7
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 133,
@@ -6823,15 +6820,15 @@
    "count": 134,
    "ok": true,
    "seconds": 11.5
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 134,
+   "ok": true,
+   "seconds": 12.6
   }
  ],
  "Stripe": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 733,
-   "ok": true,
-   "seconds": 0.5
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 732,
@@ -6909,15 +6906,15 @@
    "count": 742,
    "ok": true,
    "seconds": 0.7
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 742,
+   "ok": true,
+   "seconds": 0.6
   }
  ],
  "Texas Instruments": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 115,
-   "ok": true,
-   "seconds": 27.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 115,
@@ -6995,15 +6992,15 @@
    "count": 120,
    "ok": true,
    "seconds": 29.1
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 120,
+   "ok": true,
+   "seconds": 31.3
   }
  ],
  "Unacademy": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 3,
-   "ok": true,
-   "seconds": 1.2
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 3,
@@ -7081,15 +7078,15 @@
    "count": 3,
    "ok": true,
    "seconds": 1.1
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 3,
+   "ok": true,
+   "seconds": 1.4
   }
  ],
  "Upstox": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 1,
-   "ok": true,
-   "seconds": 0.6
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 1,
@@ -7167,15 +7164,15 @@
    "count": 1,
    "ok": true,
    "seconds": 0.5
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 1,
+   "ok": true,
+   "seconds": 0.8
   }
  ],
  "Urban Company": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 10,
-   "ok": true,
-   "seconds": 0.8
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 10,
@@ -7253,15 +7250,15 @@
    "count": 10,
    "ok": true,
    "seconds": 0.8
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 10,
+   "ok": true,
+   "seconds": 0.8
   }
  ],
  "Visa": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 87,
-   "ok": true,
-   "seconds": 34.3
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 87,
@@ -7339,15 +7336,15 @@
    "count": 95,
    "ok": true,
    "seconds": 34.0
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 97,
+   "ok": true,
+   "seconds": 35.0
   }
  ],
  "Wipro": [
-  {
-   "at": "2026-12-12T18:55+00:00",
-   "count": 600,
-   "ok": true,
-   "seconds": 100.8
-  },
   {
    "at": "2026-12-13T01:28+00:00",
    "count": 600,
@@ -7425,6 +7422,12 @@
    "count": 600,
    "ok": true,
    "seconds": 89.4
+  },
+  {
+   "at": "2026-12-18T10:11+00:00",
+   "count": 600,
+   "ok": true,
+   "seconds": 93.9
   }
  ]
 }
