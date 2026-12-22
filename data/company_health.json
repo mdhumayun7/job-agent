@@ -1,13 +1,6 @@
 {
  "AMD": [
   {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 0,
-   "error": "jibe:careers.amd.com request failed after 3 attempts: https://careers.amd.com/api/jobs -- HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false&location=India (Caused by ConnectTimeoutError(<HTTPSConnec",
-   "ok": false,
-   "seconds": 184.9
-  },
-  {
    "at": "2026-12-19T00:54+00:00",
    "count": 0,
    "error": "jibe:careers.amd.com request failed after 3 attempts: https://careers.amd.com/api/jobs -- HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false&location=India (Caused by ConnectTimeoutError(<HTTPSConnec",
@@ -97,15 +90,16 @@
    "error": "jibe:careers.amd.com request failed after 3 attempts: https://careers.amd.com/api/jobs -- HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false&location=India (Caused by ConnectTimeoutError(<HTTPSConnec",
    "ok": false,
    "seconds": 184.9
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "jibe:careers.amd.com request failed after 3 attempts: https://careers.amd.com/api/jobs -- HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false&location=India (Caused by ConnectTimeoutError(<HTTPSConnec",
+   "ok": false,
+   "seconds": 184.9
   }
  ],
  "Accenture": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 400,
-   "ok": true,
-   "seconds": 145.2
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 398,
@@ -183,15 +177,15 @@
    "count": 399,
    "ok": true,
    "seconds": 152.8
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 400,
+   "ok": true,
+   "seconds": 137.0
   }
  ],
  "Adobe": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 56,
-   "ok": true,
-   "seconds": 6.8
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 55,
@@ -269,15 +263,16 @@
    "count": 56,
    "ok": true,
    "seconds": 6.0
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:adobe request failed after 3 attempts: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs -- 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
+   "ok": false,
+   "seconds": 30.3
   }
  ],
  "Airbnb": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 182,
-   "ok": true,
-   "seconds": 0.4
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 189,
@@ -355,15 +350,15 @@
    "count": 194,
    "ok": true,
    "seconds": 0.3
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 193,
+   "ok": true,
+   "seconds": 0.4
   }
  ],
  "Amazon": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 600,
-   "ok": true,
-   "seconds": 10.1
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 600,
@@ -441,15 +436,15 @@
    "count": 600,
    "ok": true,
    "seconds": 11.6
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 600,
+   "ok": true,
+   "seconds": 10.6
   }
  ],
  "Analog Devices": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 65,
-   "ok": true,
-   "seconds": 8.8
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 65,
@@ -527,15 +522,16 @@
    "count": 63,
    "ok": true,
    "seconds": 7.3
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:analogdevices request failed after 3 attempts: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs -- 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
+   "ok": false,
+   "seconds": 30.4
   }
  ],
  "Anthropic": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 720,
-   "ok": true,
-   "seconds": 7.7
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 728,
@@ -613,15 +609,15 @@
    "count": 732,
    "ok": true,
    "seconds": 7.1
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 731,
+   "ok": true,
+   "seconds": 7.7
   }
  ],
  "Applied Materials": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 188,
-   "ok": true,
-   "seconds": 25.7
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 188,
@@ -699,15 +695,15 @@
    "count": 180,
    "ok": true,
    "seconds": 25.1
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 180,
+   "ok": true,
+   "seconds": 94.7
   }
  ],
  "Atlassian": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 0,
-   "ok": true,
-   "seconds": 0.2
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 0,
@@ -785,15 +781,15 @@
    "count": 0,
    "ok": true,
    "seconds": 0.2
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "ok": true,
+   "seconds": 0.2
   }
  ],
  "Bosch": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 100,
-   "ok": true,
-   "seconds": 28.5
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 100,
@@ -871,15 +867,15 @@
    "count": 100,
    "ok": true,
    "seconds": 26.3
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 100,
+   "ok": true,
+   "seconds": 29.6
   }
  ],
  "Broadcom": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 72,
-   "ok": true,
-   "seconds": 10.3
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 72,
@@ -957,15 +953,16 @@
    "count": 76,
    "ok": true,
    "seconds": 7.5
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:broadcom request failed after 3 attempts: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs -- 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
+   "ok": false,
+   "seconds": 30.3
   }
  ],
  "BrowserStack": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 24,
-   "ok": true,
-   "seconds": 6.2
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 24,
@@ -1043,15 +1040,15 @@
    "count": 12,
    "ok": true,
    "seconds": 1.8
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 14,
+   "ok": true,
+   "seconds": 1.6
   }
  ],
  "C-DAC": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 7,
-   "ok": true,
-   "seconds": 6.6
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 7,
@@ -1129,15 +1126,15 @@
    "count": 7,
    "ok": true,
    "seconds": 6.8
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 7,
+   "ok": true,
+   "seconds": 2.4
   }
  ],
  "CRED": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 14,
-   "ok": true,
-   "seconds": 0.5
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 14,
@@ -1215,15 +1212,15 @@
    "count": 15,
    "ok": true,
    "seconds": 0.5
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 15,
+   "ok": true,
+   "seconds": 0.6
   }
  ],
  "Cadence": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 222,
-   "ok": true,
-   "seconds": 43.6
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 222,
@@ -1301,15 +1298,15 @@
    "count": 215,
    "ok": true,
    "seconds": 33.2
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 214,
+   "ok": true,
+   "seconds": 208.7
   }
  ],
  "Capgemini": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 906,
-   "ok": true,
-   "seconds": 7.2
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 867,
@@ -1394,15 +1391,16 @@
    "error": "capgemini request failed after 3 attempts: https://cg-jobstream-api.azurewebsites.net/api/job-search -- HTTPSConnectionPool(host='cg-jobstream-api.azurewebsites.net', port=443): Read timed out. (read timeout=20)",
    "ok": false,
    "seconds": 64.9
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "capgemini request failed after 3 attempts: https://cg-jobstream-api.azurewebsites.net/api/job-search -- HTTPSConnectionPool(host='cg-jobstream-api.azurewebsites.net', port=443): Read timed out. (read timeout=20)",
+   "ok": false,
+   "seconds": 64.8
   }
  ],
  "Cars24": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 1,
-   "ok": true,
-   "seconds": 0.5
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 1,
@@ -1480,15 +1478,15 @@
    "count": 1,
    "ok": true,
    "seconds": 0.6
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 1,
+   "ok": true,
+   "seconds": 0.8
   }
  ],
  "Cisco": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 356,
-   "ok": true,
-   "seconds": 63.7
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 355,
@@ -1566,15 +1564,16 @@
    "count": 336,
    "ok": true,
    "seconds": 54.2
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:cisco request failed after 3 attempts: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs -- 429 Client Error: Too Many Requests for url: https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs",
+   "ok": false,
+   "seconds": 61.7
   }
  ],
  "Cloudflare": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 560,
-   "ok": true,
-   "seconds": 2.1
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 560,
@@ -1652,15 +1651,15 @@
    "count": 557,
    "ok": true,
    "seconds": 2.4
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 558,
+   "ok": true,
+   "seconds": 3.0
   }
  ],
  "Coinbase": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 223,
-   "ok": true,
-   "seconds": 0.4
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 221,
@@ -1738,15 +1737,15 @@
    "count": 219,
    "ok": true,
    "seconds": 0.3
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 220,
+   "ok": true,
+   "seconds": 0.5
   }
  ],
  "Confluent": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 0,
-   "ok": true,
-   "seconds": 0.2
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 0,
@@ -1824,15 +1823,15 @@
    "count": 0,
    "ok": true,
    "seconds": 0.1
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "ok": true,
+   "seconds": 0.1
   }
  ],
  "DXC Technology": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 184,
-   "ok": true,
-   "seconds": 54.5
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 184,
@@ -1910,15 +1909,16 @@
    "count": 187,
    "ok": true,
    "seconds": 46.2
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:dxctechnology request failed after 3 attempts: https://dxctechnology.wd1.myworkdayjobs.com/wday/cxs/dxctechnology/DXCJobs/jobs -- 429 Client Error: Too Many Requests for url: https://dxctechnology.wd1.myworkdayjobs.com/wday/cxs/dxctechnology/DXCJobs/jobs",
+   "ok": false,
+   "seconds": 30.3
   }
  ],
  "Databricks": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 751,
-   "ok": true,
-   "seconds": 5.5
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 746,
@@ -1996,15 +1996,15 @@
    "count": 727,
    "ok": true,
    "seconds": 4.4
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 730,
+   "ok": true,
+   "seconds": 5.5
   }
  ],
  "Datadog": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 399,
-   "ok": true,
-   "seconds": 3.1
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 392,
@@ -2082,16 +2082,15 @@
    "count": 396,
    "ok": true,
    "seconds": 2.8
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 392,
+   "ok": true,
+   "seconds": 2.7
   }
  ],
  "Delhivery": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 0,
-   "error": "darwinbox:delhivery request failed after 3 attempts: https://delhivery.darwinbox.in/ms/candidateapi/job -- 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50",
-   "ok": false,
-   "seconds": 4.7
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 0,
@@ -2182,15 +2181,16 @@
    "error": "darwinbox:delhivery request failed after 3 attempts: https://delhivery.darwinbox.in/ms/candidateapi/job -- 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50",
    "ok": false,
    "seconds": 4.9
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "darwinbox:delhivery request failed after 3 attempts: https://delhivery.darwinbox.in/ms/candidateapi/job -- 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50",
+   "ok": false,
+   "seconds": 4.9
   }
  ],
  "Dell Technologies": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 68,
-   "ok": true,
-   "seconds": 23.7
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 64,
@@ -2268,15 +2268,15 @@
    "count": 73,
    "ok": true,
    "seconds": 19.7
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 72,
+   "ok": true,
+   "seconds": 21.6
   }
  ],
  "Discord": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 23,
-   "ok": true,
-   "seconds": 0.3
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 23,
@@ -2351,6 +2351,12 @@
   },
   {
    "at": "2026-12-22T10:49+00:00",
+   "count": 24,
+   "ok": true,
+   "seconds": 0.2
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
    "count": 24,
    "ok": true,
    "seconds": 0.2
@@ -2358,12 +2364,6 @@
  ],
  "Docker": [
   {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 28,
-   "ok": true,
-   "seconds": 0.1
-  },
-  {
    "at": "2026-12-19T00:54+00:00",
    "count": 28,
    "ok": true,
@@ -2440,15 +2440,15 @@
    "count": 28,
    "ok": true,
    "seconds": 0.1
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 28,
+   "ok": true,
+   "seconds": 0.8
   }
  ],
  "EY": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 600,
-   "ok": true,
-   "seconds": 48.1
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 600,
@@ -2527,15 +2527,15 @@
    "count": 600,
    "ok": true,
    "seconds": 34.2
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 600,
+   "ok": true,
+   "seconds": 28.0
   }
  ],
  "Elastic": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 315,
-   "ok": true,
-   "seconds": 4.1
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 324,
@@ -2613,15 +2613,15 @@
    "count": 329,
    "ok": true,
    "seconds": 3.9
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 318,
+   "ok": true,
+   "seconds": 4.0
   }
  ],
  "Ericsson": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 112,
-   "ok": true,
-   "seconds": 25.3
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 101,
@@ -2699,15 +2699,15 @@
    "count": 91,
    "ok": true,
    "seconds": 21.0
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 90,
+   "ok": true,
+   "seconds": 19.9
   }
  ],
  "Freshworks": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 100,
-   "ok": true,
-   "seconds": 30.0
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 100,
@@ -2785,15 +2785,15 @@
    "count": 100,
    "ok": true,
    "seconds": 28.8
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 100,
+   "ok": true,
+   "seconds": 35.0
   }
  ],
  "Genpact": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 400,
-   "ok": true,
-   "seconds": 54.0
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 400,
@@ -2871,16 +2871,15 @@
    "count": 400,
    "ok": true,
    "seconds": 50.4
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 400,
+   "ok": true,
+   "seconds": 54.1
   }
  ],
  "GitHub": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 0,
-   "error": "jibe:www.github.careers request failed after 3 attempts: https://www.github.careers/api/jobs -- HTTPSConnectionPool(host='www.github.careers', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false (Caused by ConnectTimeoutError(<HTTPSConnection(h",
-   "ok": false,
-   "seconds": 185.8
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 0,
@@ -2959,15 +2958,15 @@
    "count": 0,
    "ok": true,
    "seconds": 0.6
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "ok": true,
+   "seconds": 0.3
   }
  ],
  "GitLab": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 230,
-   "ok": true,
-   "seconds": 2.3
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 227,
@@ -3045,15 +3044,15 @@
    "count": 230,
    "ok": true,
    "seconds": 2.1
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 231,
+   "ok": true,
+   "seconds": 2.7
   }
  ],
  "Groww": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 10,
-   "ok": true,
-   "seconds": 0.3
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 10,
@@ -3131,15 +3130,15 @@
    "count": 8,
    "ok": true,
    "seconds": 0.2
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 8,
+   "ok": true,
+   "seconds": 0.2
   }
  ],
  "HCLTech": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 600,
-   "ok": true,
-   "seconds": 48.5
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 600,
@@ -3217,15 +3216,15 @@
    "count": 600,
    "ok": true,
    "seconds": 53.2
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 600,
+   "ok": true,
+   "seconds": 44.8
   }
  ],
  "HP": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 85,
-   "ok": true,
-   "seconds": 11.7
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 85,
@@ -3303,15 +3302,16 @@
    "count": 84,
    "ok": true,
    "seconds": 12.0
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:hp request failed after 3 attempts: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs -- 429 Client Error: Too Many Requests for url: https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/jobs",
+   "ok": false,
+   "seconds": 43.0
   }
  ],
  "Hewlett Packard Enterprise": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 286,
-   "ok": true,
-   "seconds": 60.8
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 283,
@@ -3389,15 +3389,16 @@
    "count": 282,
    "ok": true,
    "seconds": 60.9
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:hpe request failed after 3 attempts: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs -- 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs",
+   "ok": false,
+   "seconds": 30.3
   }
  ],
  "Hugging Face": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 5,
-   "ok": true,
-   "seconds": 0.2
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 5,
@@ -3476,15 +3477,15 @@
    "count": 5,
    "ok": true,
    "seconds": 0.2
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 5,
+   "ok": true,
+   "seconds": 0.3
   }
  ],
  "IBM": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 1500,
-   "ok": true,
-   "seconds": 9.6
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 1500,
@@ -3562,15 +3563,15 @@
    "count": 1500,
    "ok": true,
    "seconds": 12.5
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 1500,
+   "ok": true,
+   "seconds": 15.2
   }
  ],
  "ISRO": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 118,
-   "ok": true,
-   "seconds": 0.3
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 118,
@@ -3648,15 +3649,15 @@
    "count": 118,
    "ok": true,
    "seconds": 0.8
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 118,
+   "ok": true,
+   "seconds": 2.3
   }
  ],
  "InMobi": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 57,
-   "ok": true,
-   "seconds": 0.7
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 56,
@@ -3734,15 +3735,15 @@
    "count": 54,
    "ok": true,
    "seconds": 0.7
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 53,
+   "ok": true,
+   "seconds": 0.9
   }
  ],
  "Infineon Technologies": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 166,
-   "ok": true,
-   "seconds": 38.0
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 166,
@@ -3820,15 +3821,15 @@
    "count": 164,
    "ok": true,
    "seconds": 68.5
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 163,
+   "ok": true,
+   "seconds": 38.8
   }
  ],
  "Infosys": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 1029,
-   "ok": true,
-   "seconds": 3.4
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 1037,
@@ -3906,15 +3907,15 @@
    "count": 1021,
    "ok": true,
    "seconds": 4.7
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 1021,
+   "ok": true,
+   "seconds": 3.7
   }
  ],
  "Instacart": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 89,
-   "ok": true,
-   "seconds": 1.1
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 82,
@@ -3992,15 +3993,15 @@
    "count": 72,
    "ok": true,
    "seconds": 0.2
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 70,
+   "ok": true,
+   "seconds": 0.2
   }
  ],
  "Intel": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 84,
-   "ok": true,
-   "seconds": 10.6
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 84,
@@ -4078,15 +4079,15 @@
    "count": 82,
    "ok": true,
    "seconds": 11.3
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 80,
+   "ok": true,
+   "seconds": 118.3
   }
  ],
  "KPMG": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 400,
-   "ok": true,
-   "seconds": 20.2
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 400,
@@ -4164,15 +4165,15 @@
    "count": 400,
    "ok": true,
    "seconds": 19.9
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 400,
+   "ok": true,
+   "seconds": 20.4
   }
  ],
  "Lyft": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 147,
-   "ok": true,
-   "seconds": 0.3
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 141,
@@ -4250,15 +4251,15 @@
    "count": 151,
    "ok": true,
    "seconds": 0.2
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 159,
+   "ok": true,
+   "seconds": 0.3
   }
  ],
  "MakeMyTrip": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 57,
-   "ok": true,
-   "seconds": 2.8
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 55,
@@ -4336,15 +4337,15 @@
    "count": 55,
    "ok": true,
    "seconds": 2.1
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 55,
+   "ok": true,
+   "seconds": 2.7
   }
  ],
  "Marvell": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 51,
-   "ok": true,
-   "seconds": 5.0
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 51,
@@ -4422,15 +4423,16 @@
    "count": 52,
    "ok": true,
    "seconds": 4.8
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:marvell request failed after 3 attempts: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs -- 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
+   "ok": false,
+   "seconds": 43.1
   }
  ],
  "Mastercard": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 90,
-   "ok": true,
-   "seconds": 37.9
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 90,
@@ -4508,15 +4510,16 @@
    "count": 89,
    "ok": true,
    "seconds": 52.8
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:mastercard request failed after 3 attempts: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs -- 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs",
+   "ok": false,
+   "seconds": 43.8
   }
  ],
  "Meesho": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 64,
-   "ok": true,
-   "seconds": 0.6
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 64,
@@ -4594,15 +4597,15 @@
    "count": 62,
    "ok": true,
    "seconds": 0.5
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 62,
+   "ok": true,
+   "seconds": 0.7
   }
  ],
  "Micron": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 338,
-   "ok": true,
-   "seconds": 25.3
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 338,
@@ -4680,15 +4683,16 @@
    "count": 338,
    "ok": true,
    "seconds": 23.0
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:micron request failed after 3 attempts: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs -- 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs",
+   "ok": false,
+   "seconds": 84.7
   }
  ],
  "Microsoft": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 194,
-   "ok": true,
-   "seconds": 183.7
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 188,
@@ -4770,15 +4774,15 @@
    "count": 191,
    "ok": true,
    "seconds": 216.1
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 193,
+   "ok": true,
+   "seconds": 266.2
   }
  ],
  "MongoDB": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 451,
-   "ok": true,
-   "seconds": 3.6
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 455,
@@ -4856,15 +4860,15 @@
    "count": 449,
    "ok": true,
    "seconds": 2.9
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 448,
+   "ok": true,
+   "seconds": 3.1
   }
  ],
  "Motorola Solutions": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 50,
-   "ok": true,
-   "seconds": 43.0
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 50,
@@ -4942,15 +4946,15 @@
    "count": 39,
    "ok": true,
    "seconds": 15.8
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 35,
+   "ok": true,
+   "seconds": 147.7
   }
  ],
  "NTT DATA": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 500,
-   "ok": true,
-   "seconds": 10.3
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 500,
@@ -5028,15 +5032,15 @@
    "count": 288,
    "ok": true,
    "seconds": 5.6
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 290,
+   "ok": true,
+   "seconds": 5.6
   }
  ],
  "NVIDIA": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 231,
-   "ok": true,
-   "seconds": 60.3
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 230,
@@ -5114,16 +5118,16 @@
    "count": 234,
    "ok": true,
    "seconds": 61.8
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:nvidia request failed after 3 attempts: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs -- 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
+   "ok": false,
+   "seconds": 30.6
   }
  ],
  "NXP Semiconductors": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 0,
-   "error": "workday:nxp request failed after 3 attempts: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
-   "ok": false,
-   "seconds": 6.1
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 0,
@@ -5214,15 +5218,16 @@
    "error": "workday:nxp request failed after 3 attempts: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "ok": false,
    "seconds": 6.1
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:nxp request failed after 3 attempts: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "ok": false,
+   "seconds": 5.9
   }
  ],
  "Nokia": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 207,
-   "ok": true,
-   "seconds": 48.1
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 195,
@@ -5300,15 +5305,15 @@
    "count": 196,
    "ok": true,
    "seconds": 44.1
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 202,
+   "ok": true,
+   "seconds": 42.3
   }
  ],
  "OpenAI": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 900,
-   "ok": true,
-   "seconds": 0.5
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 909,
@@ -5386,15 +5391,15 @@
    "count": 893,
    "ok": true,
    "seconds": 0.5
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 892,
+   "ok": true,
+   "seconds": 0.4
   }
  ],
  "Oracle": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 400,
-   "ok": true,
-   "seconds": 96.5
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 400,
@@ -5472,15 +5477,16 @@
    "count": 400,
    "ok": true,
    "seconds": 108.6
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "oracle:CX_45001@eeho request failed after 3 attempts: https://eeho.fa.us2.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=CX_45001,limit=100,offset=0,sortBy=POSTING_DATES_DESC -- HTTPSConnectio",
+   "ok": false,
+   "seconds": 65.0
   }
  ],
  "PayPal": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 49,
-   "ok": true,
-   "seconds": 29.0
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 50,
@@ -5558,15 +5564,16 @@
    "count": 55,
    "ok": true,
    "seconds": 31.0
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:paypal request failed after 3 attempts: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs -- 429 Client Error: Too Many Requests for url: https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs",
+   "ok": false,
+   "seconds": 41.3
   }
  ],
  "Paytm": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 188,
-   "ok": true,
-   "seconds": 0.6
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 188,
@@ -5644,15 +5651,15 @@
    "count": 187,
    "ok": true,
    "seconds": 0.5
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 187,
+   "ok": true,
+   "seconds": 1.8
   }
  ],
  "PhonePe": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 100,
-   "ok": true,
-   "seconds": 48.0
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 100,
@@ -5730,15 +5737,15 @@
    "count": 100,
    "ok": true,
    "seconds": 42.6
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 100,
+   "ok": true,
+   "seconds": 58.7
   }
  ],
  "Pinterest": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 131,
-   "ok": true,
-   "seconds": 0.3
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 129,
@@ -5816,15 +5823,15 @@
    "count": 127,
    "ok": true,
    "seconds": 0.2
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 126,
+   "ok": true,
+   "seconds": 0.3
   }
  ],
  "Postman": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 18,
-   "ok": true,
-   "seconds": 2.2
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 18,
@@ -5902,15 +5909,15 @@
    "count": 18,
    "ok": true,
    "seconds": 2.0
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 18,
+   "ok": true,
+   "seconds": 2.2
   }
  ],
  "PwC": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 400,
-   "ok": true,
-   "seconds": 54.6
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 400,
@@ -5988,15 +5995,15 @@
    "count": 400,
    "ok": true,
    "seconds": 42.0
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 400,
+   "ok": true,
+   "seconds": 41.4
   }
  ],
  "Qualcomm": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 398,
-   "ok": true,
-   "seconds": 173.3
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 400,
@@ -6074,15 +6081,15 @@
    "count": 400,
    "ok": true,
    "seconds": 253.9
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 399,
+   "ok": true,
+   "seconds": 296.1
   }
  ],
  "Razorpay": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 25,
-   "ok": true,
-   "seconds": 0.4
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 25,
@@ -6160,15 +6167,15 @@
    "count": 26,
    "ok": true,
    "seconds": 0.4
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 24,
+   "ok": true,
+   "seconds": 0.3
   }
  ],
  "Red Hat": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 8,
-   "ok": true,
-   "seconds": 2.8
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 8,
@@ -6246,15 +6253,16 @@
    "count": 6,
    "ok": true,
    "seconds": 2.6
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:redhat request failed after 3 attempts: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs -- 429 Client Error: Too Many Requests for url: https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs",
+   "ok": false,
+   "seconds": 30.3
   }
  ],
  "Robinhood": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 214,
-   "ok": true,
-   "seconds": 0.3
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 214,
@@ -6332,15 +6340,15 @@
    "count": 216,
    "ok": true,
    "seconds": 0.4
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 217,
+   "ok": true,
+   "seconds": 3.1
   }
  ],
  "Salesforce": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 84,
-   "ok": true,
-   "seconds": 8.9
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 81,
@@ -6418,15 +6426,15 @@
    "count": 72,
    "ok": true,
    "seconds": 7.4
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 68,
+   "ok": true,
+   "seconds": 8.9
   }
  ],
  "Samsung": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 31,
-   "ok": true,
-   "seconds": 4.9
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 31,
@@ -6504,15 +6512,15 @@
    "count": 32,
    "ok": true,
    "seconds": 4.9
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 32,
+   "ok": true,
+   "seconds": 4.5
   }
  ],
  "ServiceNow": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 1,
-   "ok": true,
-   "seconds": 0.5
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 1,
@@ -6590,15 +6598,15 @@
    "count": 1,
    "ok": true,
    "seconds": 0.4
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 1,
+   "ok": true,
+   "seconds": 0.9
   }
  ],
  "ShareChat": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 14,
-   "ok": true,
-   "seconds": 1.4
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 14,
@@ -6676,15 +6684,15 @@
    "count": 10,
    "ok": true,
    "seconds": 2.1
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 10,
+   "ok": true,
+   "seconds": 1.3
   }
  ],
  "Snowflake": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 404,
-   "ok": true,
-   "seconds": 2.6
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 404,
@@ -6762,15 +6770,15 @@
    "count": 397,
    "ok": true,
    "seconds": 1.1
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 400,
+   "ok": true,
+   "seconds": 1.7
   }
  ],
  "Sony": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 132,
-   "ok": true,
-   "seconds": 12.5
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 133,
@@ -6848,15 +6856,16 @@
    "count": 130,
    "ok": true,
    "seconds": 11.7
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:sonyglobal request failed after 3 attempts: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs -- 429 Client Error: Too Many Requests for url: https://sonyglobal.wd1.myworkdayjobs.com/wday/cxs/sonyglobal/SonyGlobalCareers/jobs",
+   "ok": false,
+   "seconds": 92.6
   }
  ],
  "Stripe": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 741,
-   "ok": true,
-   "seconds": 0.4
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 742,
@@ -6934,15 +6943,15 @@
    "count": 731,
    "ok": true,
    "seconds": 0.5
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 731,
+   "ok": true,
+   "seconds": 0.6
   }
  ],
  "Texas Instruments": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 120,
-   "ok": true,
-   "seconds": 34.6
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 120,
@@ -7020,15 +7029,15 @@
    "count": 122,
    "ok": true,
    "seconds": 28.7
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 122,
+   "ok": true,
+   "seconds": 30.3
   }
  ],
  "Unacademy": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 3,
-   "ok": true,
-   "seconds": 1.2
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 3,
@@ -7106,15 +7115,15 @@
    "count": 3,
    "ok": true,
    "seconds": 1.4
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 3,
+   "ok": true,
+   "seconds": 1.6
   }
  ],
  "Upstox": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 1,
-   "ok": true,
-   "seconds": 0.5
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 1,
@@ -7192,15 +7201,15 @@
    "count": 1,
    "ok": true,
    "seconds": 0.7
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 1,
+   "ok": true,
+   "seconds": 0.8
   }
  ],
  "Urban Company": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 10,
-   "ok": true,
-   "seconds": 0.8
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 10,
@@ -7278,15 +7287,15 @@
    "count": 10,
    "ok": true,
    "seconds": 0.9
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 10,
+   "ok": true,
+   "seconds": 1.1
   }
  ],
  "Visa": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 98,
-   "ok": true,
-   "seconds": 37.3
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 99,
@@ -7364,15 +7373,16 @@
    "count": 102,
    "ok": true,
    "seconds": 34.4
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 0,
+   "error": "workday:visa request failed after 3 attempts: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs -- 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs",
+   "ok": false,
+   "seconds": 43.6
   }
  ],
  "Wipro": [
-  {
-   "at": "2026-12-18T16:00+00:00",
-   "count": 600,
-   "ok": true,
-   "seconds": 95.1
-  },
   {
    "at": "2026-12-19T00:54+00:00",
    "count": 600,
@@ -7450,6 +7460,12 @@
    "count": 600,
    "ok": true,
    "seconds": 96.1
+  },
+  {
+   "at": "2026-12-22T17:12+00:00",
+   "count": 600,
+   "ok": true,
+   "seconds": 84.9
   }
  ]
 }
