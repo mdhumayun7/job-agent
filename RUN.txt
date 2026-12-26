@@ -1,0 +1,1 @@
+run 420 at 2026-12-26T10:41:42Z, event schedule 30 3 * * *
