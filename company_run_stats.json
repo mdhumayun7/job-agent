@@ -1,0 +1,523 @@
+{
+  "Stripe": {
+    "ok": true,
+    "count": 716,
+    "seconds": 0.6,
+    "platform": "greenhouse"
+  },
+  "Cloudflare": {
+    "ok": true,
+    "count": 531,
+    "seconds": 3.2,
+    "platform": "greenhouse"
+  },
+  "Airbnb": {
+    "ok": true,
+    "count": 197,
+    "seconds": 0.5,
+    "platform": "greenhouse"
+  },
+  "Coinbase": {
+    "ok": true,
+    "count": 210,
+    "seconds": 0.4,
+    "platform": "greenhouse"
+  },
+  "Robinhood": {
+    "ok": true,
+    "count": 201,
+    "seconds": 0.3,
+    "platform": "greenhouse"
+  },
+  "Discord": {
+    "ok": true,
+    "count": 26,
+    "seconds": 0.2,
+    "platform": "greenhouse"
+  },
+  "Pinterest": {
+    "ok": true,
+    "count": 135,
+    "seconds": 0.2,
+    "platform": "greenhouse"
+  },
+  "Lyft": {
+    "ok": true,
+    "count": 155,
+    "seconds": 0.3,
+    "platform": "greenhouse"
+  },
+  "Instacart": {
+    "ok": true,
+    "count": 69,
+    "seconds": 0.2,
+    "platform": "greenhouse"
+  },
+  "GitLab": {
+    "ok": true,
+    "count": 240,
+    "seconds": 0.3,
+    "platform": "greenhouse"
+  },
+  "Anthropic": {
+    "ok": true,
+    "count": 737,
+    "seconds": 7.4,
+    "platform": "greenhouse"
+  },
+  "Postman": {
+    "ok": true,
+    "count": 16,
+    "seconds": 0.6,
+    "platform": "workday"
+  },
+  "Razorpay": {
+    "ok": true,
+    "count": 16,
+    "seconds": 0.1,
+    "platform": "greenhouse"
+  },
+  "BrowserStack": {
+    "ok": true,
+    "count": 27,
+    "seconds": 2.7,
+    "platform": "workday"
+  },
+  "Freshworks": {
+    "ok": true,
+    "count": 100,
+    "seconds": 29.8,
+    "platform": "smartrecruiters"
+  },
+  "CRED": {
+    "ok": true,
+    "count": 12,
+    "seconds": 0.5,
+    "platform": "lever"
+  },
+  "Groww": {
+    "ok": true,
+    "count": 9,
+    "seconds": 0.2,
+    "platform": "greenhouse"
+  },
+  "InMobi": {
+    "ok": true,
+    "count": 55,
+    "seconds": 0.7,
+    "platform": "greenhouse"
+  },
+  "Databricks": {
+    "ok": true,
+    "count": 683,
+    "seconds": 5.1,
+    "platform": "greenhouse"
+  },
+  "Snowflake": {
+    "ok": true,
+    "count": 390,
+    "seconds": 3.0,
+    "platform": "ashby"
+  },
+  "MongoDB": {
+    "ok": true,
+    "count": 426,
+    "seconds": 3.2,
+    "platform": "greenhouse"
+  },
+  "Elastic": {
+    "ok": true,
+    "count": 293,
+    "seconds": 3.9,
+    "platform": "greenhouse"
+  },
+  "Confluent": {
+    "ok": true,
+    "count": 0,
+    "seconds": 0.1,
+    "platform": "ashby"
+  },
+  "Datadog": {
+    "ok": true,
+    "count": 378,
+    "seconds": 3.5,
+    "platform": "greenhouse"
+  },
+  "Atlassian": {
+    "ok": true,
+    "count": 0,
+    "seconds": 0.2,
+    "platform": "custom_api"
+  },
+  "Hugging Face": {
+    "ok": true,
+    "count": 7,
+    "seconds": 0.2,
+    "platform": "workable"
+  },
+  "Microsoft": {
+    "ok": true,
+    "count": 140,
+    "seconds": 299.6,
+    "platform": "eightfold"
+  },
+  "Amazon": {
+    "ok": true,
+    "count": 600,
+    "seconds": 10.7,
+    "platform": "amazon_custom"
+  },
+  "Infosys": {
+    "ok": true,
+    "count": 542,
+    "seconds": 2.6,
+    "platform": "custom_api"
+  },
+  "Wipro": {
+    "ok": true,
+    "count": 600,
+    "seconds": 87.8,
+    "platform": "successfactors"
+  },
+  "MakeMyTrip": {
+    "ok": true,
+    "count": 33,
+    "seconds": 2.3,
+    "platform": "makemytrip_custom"
+  },
+  "IBM": {
+    "ok": true,
+    "count": 1500,
+    "seconds": 23.8,
+    "platform": "custom_api"
+  },
+  "NVIDIA": {
+    "ok": true,
+    "count": 221,
+    "seconds": 57.2,
+    "platform": "workday"
+  },
+  "Intel": {
+    "ok": true,
+    "count": 78,
+    "seconds": 11.3,
+    "platform": "workday"
+  },
+  "AMD": {
+    "ok": false,
+    "count": 0,
+    "seconds": 184.8,
+    "error": "jibe:careers.amd.com request failed after 3 attempts: https://careers.amd.com/api/jobs -- HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false&location=India (Caused by ConnectTimeoutError(<HTTPSConnec",
+    "platform": "jibe"
+  },
+  "Qualcomm": {
+    "ok": true,
+    "count": 400,
+    "seconds": 201.5,
+    "platform": "eightfold"
+  },
+  "Cisco": {
+    "ok": true,
+    "count": 316,
+    "seconds": 52.2,
+    "platform": "workday"
+  },
+  "Oracle": {
+    "ok": true,
+    "count": 372,
+    "seconds": 110.2,
+    "platform": "oracle_hcm"
+  },
+  "Salesforce": {
+    "ok": true,
+    "count": 65,
+    "seconds": 6.2,
+    "platform": "workday"
+  },
+  "Adobe": {
+    "ok": true,
+    "count": 56,
+    "seconds": 7.3,
+    "platform": "workday"
+  },
+  "ServiceNow": {
+    "ok": true,
+    "count": 1,
+    "seconds": 0.5,
+    "platform": "smartrecruiters"
+  },
+  "Broadcom": {
+    "ok": true,
+    "count": 71,
+    "seconds": 8.2,
+    "platform": "workday"
+  },
+  "Red Hat": {
+    "ok": true,
+    "count": 4,
+    "seconds": 1.1,
+    "platform": "workday"
+  },
+  "Dell Technologies": {
+    "ok": true,
+    "count": 28,
+    "seconds": 11.9,
+    "platform": "oracle_hcm"
+  },
+  "Hewlett Packard Enterprise": {
+    "ok": true,
+    "count": 274,
+    "seconds": 63.3,
+    "platform": "workday"
+  },
+  "HP": {
+    "ok": true,
+    "count": 77,
+    "seconds": 9.9,
+    "platform": "workday"
+  },
+  "Samsung": {
+    "ok": true,
+    "count": 10,
+    "seconds": 3.2,
+    "platform": "workday"
+  },
+  "Sony": {
+    "ok": true,
+    "count": 133,
+    "seconds": 10.7,
+    "platform": "workday"
+  },
+  "Bosch": {
+    "ok": true,
+    "count": 100,
+    "seconds": 25.3,
+    "platform": "smartrecruiters"
+  },
+  "Ericsson": {
+    "ok": true,
+    "count": 57,
+    "seconds": 20.2,
+    "platform": "eightfold"
+  },
+  "Nokia": {
+    "ok": true,
+    "count": 144,
+    "seconds": 26.6,
+    "platform": "oracle_hcm"
+  },
+  "Motorola Solutions": {
+    "ok": true,
+    "count": 32,
+    "seconds": 16.1,
+    "platform": "workday"
+  },
+  "PayPal": {
+    "ok": true,
+    "count": 47,
+    "seconds": 34.0,
+    "platform": "workday"
+  },
+  "Visa": {
+    "ok": true,
+    "count": 97,
+    "seconds": 35.4,
+    "platform": "workday"
+  },
+  "Mastercard": {
+    "ok": true,
+    "count": 51,
+    "seconds": 18.3,
+    "platform": "workday"
+  },
+  "GitHub": {
+    "ok": true,
+    "count": 0,
+    "seconds": 0.6,
+    "platform": "jibe"
+  },
+  "OpenAI": {
+    "ok": true,
+    "count": 875,
+    "seconds": 0.6,
+    "platform": "ashby"
+  },
+  "HCLTech": {
+    "ok": true,
+    "count": 600,
+    "seconds": 40.4,
+    "platform": "successfactors"
+  },
+  "Accenture": {
+    "ok": true,
+    "count": 400,
+    "seconds": 109.6,
+    "platform": "workday"
+  },
+  "Capgemini": {
+    "ok": false,
+    "count": 0,
+    "seconds": 4.8,
+    "error": "capgemini request failed after 3 attempts: https://cg-jobstream-api.azurewebsites.net/api/job-search -- 403 Client Error: Ip Forbidden for url: https://cg-jobstream-api.azurewebsites.net/api/job-search?page=1&size=100&country_code=in-en",
+    "platform": "custom_api"
+  },
+  "DXC Technology": {
+    "ok": true,
+    "count": 162,
+    "seconds": 42.6,
+    "platform": "workday"
+  },
+  "NTT DATA": {
+    "ok": true,
+    "count": 500,
+    "seconds": 10.3,
+    "platform": "phenom"
+  },
+  "Genpact": {
+    "ok": true,
+    "count": 400,
+    "seconds": 37.1,
+    "platform": "workday"
+  },
+  "EY": {
+    "ok": true,
+    "count": 600,
+    "seconds": 30.7,
+    "platform": "successfactors"
+  },
+  "KPMG": {
+    "ok": true,
+    "count": 348,
+    "seconds": 22.2,
+    "platform": "oracle_hcm"
+  },
+  "PwC": {
+    "ok": true,
+    "count": 400,
+    "seconds": 41.4,
+    "platform": "workday"
+  },
+  "Meesho": {
+    "ok": true,
+    "count": 61,
+    "seconds": 0.6,
+    "platform": "lever"
+  },
+  "PhonePe": {
+    "ok": true,
+    "count": 100,
+    "seconds": 46.0,
+    "platform": "smartrecruiters"
+  },
+  "Paytm": {
+    "ok": true,
+    "count": 189,
+    "seconds": 0.6,
+    "platform": "lever"
+  },
+  "Delhivery": {
+    "ok": false,
+    "count": 0,
+    "seconds": 4.7,
+    "error": "darwinbox:delhivery request failed after 3 attempts: https://delhivery.darwinbox.in/ms/candidateapi/job -- 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50",
+    "platform": "darwinbox"
+  },
+  "ShareChat": {
+    "ok": true,
+    "count": 11,
+    "seconds": 1.2,
+    "platform": "custom_api"
+  },
+  "Unacademy": {
+    "ok": true,
+    "count": 3,
+    "seconds": 0.9,
+    "platform": "smartrecruiters"
+  },
+  "Upstox": {
+    "ok": true,
+    "count": 1,
+    "seconds": 0.5,
+    "platform": "smartrecruiters"
+  },
+  "Cars24": {
+    "ok": true,
+    "count": 1,
+    "seconds": 0.5,
+    "platform": "smartrecruiters"
+  },
+  "Urban Company": {
+    "ok": true,
+    "count": 10,
+    "seconds": 0.6,
+    "platform": "custom_api"
+  },
+  "Texas Instruments": {
+    "ok": true,
+    "count": 119,
+    "seconds": 26.9,
+    "platform": "oracle_hcm"
+  },
+  "Micron": {
+    "ok": true,
+    "count": 326,
+    "seconds": 23.6,
+    "platform": "workday"
+  },
+  "NXP Semiconductors": {
+    "ok": false,
+    "count": 0,
+    "seconds": 5.9,
+    "error": "workday:nxp request failed after 3 attempts: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+    "platform": "workday"
+  },
+  "Analog Devices": {
+    "ok": true,
+    "count": 60,
+    "seconds": 6.2,
+    "platform": "workday"
+  },
+  "Infineon Technologies": {
+    "ok": true,
+    "count": 151,
+    "seconds": 33.9,
+    "platform": "eightfold"
+  },
+  "Marvell": {
+    "ok": true,
+    "count": 60,
+    "seconds": 4.8,
+    "platform": "workday"
+  },
+  "Cadence": {
+    "ok": true,
+    "count": 198,
+    "seconds": 51.3,
+    "platform": "workday"
+  },
+  "Applied Materials": {
+    "ok": true,
+    "count": 170,
+    "seconds": 22.6,
+    "platform": "workday"
+  },
+  "Docker": {
+    "ok": true,
+    "count": 28,
+    "seconds": 0.1,
+    "platform": "ashby"
+  },
+  "C-DAC": {
+    "ok": false,
+    "count": 0,
+    "seconds": 33.7,
+    "error": "govt source 'cdac': no page could be fetched",
+    "platform": "govt_notices"
+  },
+  "ISRO": {
+    "ok": true,
+    "count": 118,
+    "seconds": 0.2,
+    "platform": "govt_notices"
+  }
+}

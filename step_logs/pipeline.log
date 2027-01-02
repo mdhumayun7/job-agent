@@ -1,0 +1,169 @@
+[greenhouse] Discord: 26 jobs fetched
+[greenhouse] Pinterest: 135 jobs fetched
+[greenhouse] Robinhood: 201 jobs fetched
+[greenhouse] Lyft: 155 jobs fetched
+[greenhouse] Instacart: 69 jobs fetched
+[greenhouse] Coinbase: 210 jobs fetched
+[greenhouse] Airbnb: 197 jobs fetched
+[greenhouse] GitLab: 240 jobs fetched
+[greenhouse] Razorpay: 16 jobs fetched
+[workday:postman] using India location facet (locations, 2 value(s))
+[greenhouse] Stripe: 716 jobs fetched
+[greenhouse] Groww: 9 jobs fetched
+[workday:postman] Postman: 16 jobs fetched (India, 0 with full description)
+[lever] CRED: 12 jobs fetched
+[workday:browserstack] using India location facet (locations, 4 value(s))
+[greenhouse] InMobi: 55 jobs fetched
+[workday:browserstack] BrowserStack: 27 jobs fetched (India, 0 with full description)
+[greenhouse] Cloudflare: 531 jobs fetched
+[ashby] Confluent: 0 jobs fetched
+[atlassian] Atlassian: 0 jobs fetched
+[workable] Hugging Face: 7 jobs fetched
+[eightfold:microsoft.com] rate limited (429), waiting 10s
+[ashby] Snowflake: 390 jobs fetched
+[greenhouse] MongoDB: 426 jobs fetched
+[greenhouse] Elastic: 293 jobs fetched
+[greenhouse] Databricks: 683 jobs fetched
+[greenhouse] Datadog: 378 jobs fetched
+[infosys] Infosys: 542 jobs fetched
+[greenhouse] Anthropic: 737 jobs fetched
+[workday:nvidia] using India location facet (locationHierarchy1, 1 value(s))
+[makemytrip] MakeMyTrip: 33 jobs fetched
+[workday:intel] using India location facet (locations, 2 value(s))
+[eightfold:microsoft.com] rate limited (429), waiting 20s
+[amazon] Amazon: 600 jobs fetched (country=IND, total available=1967)
+[workday:intel] Intel: 78 jobs fetched (India, 8 with full description)
+[workday:cisco] using India location facet (locations, 15 value(s))
+[smartrecruiters] Freshworks: 100 jobs fetched
+[ibm] IBM: 1500 jobs fetched (India, total=3026)
+[workday:salesforce] using India location facet (CF_-_REC_-_LRV_-_Job_Posting_Anchor_-_Country_from_Job_Posting_Location_Extended, 1 value(s))
+[workday:salesforce] Salesforce: 65 jobs fetched (India, 3 with full description)
+[workday:adobe] using India location facet (locationCountry, 1 value(s))
+[eightfold:microsoft.com] rate limited (429), waiting 10s
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[workday:adobe] Adobe: 56 jobs fetched (India, 4 with full description)
+[smartrecruiters] ServiceNow: 1 jobs fetched
+[workday:broadcom] using India location facet (locations, 5 value(s))
+[eightfold:microsoft.com] rate limited (429), waiting 20s
+[eightfold:qualcomm.com] rate limited (429), waiting 20s
+[workday:broadcom] Broadcom: 71 jobs fetched (India, 8 with full description)
+[workday:redhat] using India location facet (a, 1 value(s))
+[workday:redhat] Red Hat: 4 jobs fetched (India, 0 with full description)
+[workday:nvidia] NVIDIA: 221 jobs fetched (India, 60 with full description)
+[workday:hpe] using India location facet (locations, 37 value(s))
+[oracle:CX_1001@enterpriseplatform] Dell Technologies: 28 jobs fetched (India, scanned 551 of 551, 2 with full description)
+[workday:hp] using India location facet (Location_Country, 1 value(s))
+[jibe:careers.amd.com] attempt 1/3 failed for https://careers.amd.com/api/jobs: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false&location=India (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f1d20980910>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))
+[workday:cisco] Cisco: 316 jobs fetched (India, 60 with full description)
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[workday:sec] using India location facet (Location_Country, 1 value(s))
+[workday:sec] Samsung: 10 jobs fetched (India, 1 with full description)
+[workday:sonyglobal] no India facet on this site -- fetching unfiltered (capped at 400)
+[workday:hp] HP: 77 jobs fetched (India, 8 with full description)
+[eightfold:microsoft.com] rate limited (429), waiting 10s
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[workday:sonyglobal] Sony: 133 jobs fetched (all locations, 7 with full description)
+[eightfold:microsoft.com] rate limited (429), waiting 20s
+[successfactors] Wipro: 600 jobs fetched (api, location=India, total=4490, 60 with description)
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[smartrecruiters] Bosch: 100 jobs fetched
+[workday:motorolasolutions] using India location facet (locationCountry, 1 value(s))
+[eightfold:ericsson.com] Ericsson: 57 jobs fetched (India, 10 with description)
+[eightfold:microsoft.com] rate limited (429), waiting 30s
+[workday:paypal] using India location facet (locations, 5 value(s))
+[eightfold:qualcomm.com] rate limited (429), waiting 20s
+[workday:motorolasolutions] Motorola Solutions: 32 jobs fetched (India, 18 with full description)
+[workday:visa] using India location facet (locationCountry, 1 value(s))
+[oracle:CX_1@fa-evmr-saasfaprod1] Nokia: 144 jobs fetched (India, scanned 648 of 648, 20 with full description)
+[workday:mastercard] using India location facet (locations, 4 value(s))
+[workday:hpe] Hewlett Packard Enterprise: 274 jobs fetched (India, 60 with full description)
+[jibe:www.github.careers] GitHub: 0 jobs fetched (location=all, total=0)
+[ashby] OpenAI: 875 jobs fetched
+[jibe:careers.amd.com] attempt 2/3 failed for https://careers.amd.com/api/jobs: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false&location=India (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f1d202d9f50>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[eightfold:microsoft.com] rate limited (429), waiting 40s
+[workday:mastercard] Mastercard: 51 jobs fetched (India, 21 with full description)
+[workday:paypal] PayPal: 47 jobs fetched (India, 38 with full description)
+[capgemini] attempt 1/3 failed for https://cg-jobstream-api.azurewebsites.net/api/job-search: 403 Client Error: Ip Forbidden for url: https://cg-jobstream-api.azurewebsites.net/api/job-search?page=1&size=100&country_code=in-en
+[workday:accenture] using India location facet (locationCountry, 1 value(s))
+[oracle:CX_45001@eeho] Oracle: 372 jobs fetched (India, scanned 3082 of 3085, 40 with full description)
+[capgemini] attempt 2/3 failed for https://cg-jobstream-api.azurewebsites.net/api/job-search: 403 Client Error: Ip Forbidden for url: https://cg-jobstream-api.azurewebsites.net/api/job-search?page=1&size=100&country_code=in-en
+[workday:dxctechnology] using India location facet (locationCountry, 1 value(s))
+[capgemini] attempt 3/3 failed for https://cg-jobstream-api.azurewebsites.net/api/job-search: 403 Client Error: Ip Forbidden for url: https://cg-jobstream-api.azurewebsites.net/api/job-search?page=1&size=100&country_code=in-en
+[eightfold:qualcomm.com] rate limited (429), waiting 10s
+[workday:visa] Visa: 97 jobs fetched (India, 40 with full description)
+[workday:genpact] using India location facet (locations, 55 value(s))
+[phenom:careers.nttdata.com] NTT DATA: 500 jobs fetched (India, total=774)
+[successfactors] HCLTech: 600 jobs fetched (api, location=all, total=12554, 7 with description)
+[eightfold:microsoft.com] rate limited (429), waiting 10s
+[workday:dxctechnology] DXC Technology: 162 jobs fetched (India, 56 with full description)
+[workday:pwc] using India location facet (locations, 27 value(s))
+[successfactors] EY: 600 jobs fetched (html, location=India, total=3330, 6 with description)
+[lever] Meesho: 61 jobs fetched
+[workday:genpact] Genpact: 400 jobs fetched (India, 33 with full description)
+[eightfold:microsoft.com] rate limited (429), waiting 10s
+[lever] Paytm: 189 jobs fetched
+[darwinbox:delhivery] attempt 1/3 failed for https://delhivery.darwinbox.in/ms/candidateapi/job: 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50
+[oracle:CX_3@ejgk] KPMG: 348 jobs fetched (India, scanned 349 of 349, 23 with full description)
+[darwinbox:delhivery] attempt 2/3 failed for https://delhivery.darwinbox.in/ms/candidateapi/job: 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50
+[sharechat] ShareChat: 11 jobs fetched
+[jibe:careers.amd.com] attempt 3/3 failed for https://careers.amd.com/api/jobs: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false&location=India (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f1d201e2090>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))
+[smartrecruiters] Unacademy: 3 jobs fetched
+[smartrecruiters] Upstox: 1 jobs fetched
+[smartrecruiters] Cars24: 1 jobs fetched
+[urbancompany] Urban Company: 10 jobs fetched
+[workday:micron] using India location facet (locations, 7 value(s))
+[darwinbox:delhivery] attempt 3/3 failed for https://delhivery.darwinbox.in/ms/candidateapi/job: 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50
+[workday:nxp] attempt 1/3 failed for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs
+[workday:nxp] attempt 2/3 failed for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs
+[workday:nxp] attempt 3/3 failed for https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs
+[workday:analogdevices] using India location facet (locationCountry, 1 value(s))
+[eightfold:microsoft.com] rate limited (429), waiting 10s
+[workday:analogdevices] Analog Devices: 60 jobs fetched (India, 6 with full description)
+[eightfold:microsoft.com] rate limited (429), waiting 10s
+[eightfold:qualcomm.com] Qualcomm: 400 jobs fetched (India, 40 with description)
+[workday:marvell] using India location facet (Country, 1 value(s))
+[workday:micron] Micron: 326 jobs fetched (India, 20 with full description)
+[workday:cadence] using India location facet (Location_Country, 1 value(s))
+[oracle:CX@edbz] Texas Instruments: 119 jobs fetched (India, scanned 730 of 730, 22 with full description)
+[workday:marvell] Marvell: 60 jobs fetched (India, 4 with full description)
+[ashby] Docker: 28 jobs fetched
+[workday:amat] using India location facet (Country, 1 value(s))
+[workday:pwc] PwC: 400 jobs fetched (India, 16 with full description)
+[govt:isro] ISRO: 118 notices
+[eightfold:microsoft.com] rate limited (429), waiting 20s
+[smartrecruiters] PhonePe: 100 jobs fetched
+[eightfold:infineon.com] Infineon Technologies: 151 jobs fetched (India, 11 with description)
+[workday:amat] Applied Materials: 170 jobs fetched (India, 18 with full description)
+[workday:accenture] Accenture: 400 jobs fetched (India, 45 with full description)
+[govt:cdac] https://www.cdac.in/index.aspx?id=current_jobs failed: HTTPSConnectionPool(host='www.cdac.in', port=443): Max retries exceeded with url: /index.aspx?id=current_jobs (Caused by NewConnectionError("HTTPSConnection(host='www.cdac.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+[workday:cadence] Cadence: 198 jobs fetched (India, 38 with full description)
+[eightfold:microsoft.com] Microsoft: 140 jobs fetched (India, 40 with description)
+[ats-pipeline] AMD FAILED: jibe:careers.amd.com request failed after 3 attempts: https://careers.amd.com/api/jobs -- HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false&location=India (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f1d201e2090>, 'Connection to careers.amd.com timed out. (connect timeout=20)')) -- continuing with other companies (its previously-seen jobs will NOT be marked closed this run)
+[ats-pipeline] Capgemini FAILED: capgemini request failed after 3 attempts: https://cg-jobstream-api.azurewebsites.net/api/job-search -- 403 Client Error: Ip Forbidden for url: https://cg-jobstream-api.azurewebsites.net/api/job-search?page=1&size=100&country_code=in-en -- continuing with other companies (its previously-seen jobs will NOT be marked closed this run)
+[ats-pipeline] Delhivery FAILED: darwinbox:delhivery request failed after 3 attempts: https://delhivery.darwinbox.in/ms/candidateapi/job -- 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50 -- continuing with other companies (its previously-seen jobs will NOT be marked closed this run)
+[ats-pipeline] NXP Semiconductors FAILED: workday:nxp request failed after 3 attempts: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- continuing with other companies (its previously-seen jobs will NOT be marked closed this run)
+[ats-pipeline] C-DAC FAILED: govt source 'cdac': no page could be fetched -- continuing with other companies (its previously-seen jobs will NOT be marked closed this run)
+
+[ats-pipeline] Companies attempted: 86 | Succeeded: 81 | Failed: 5
+  FAILED: AMD -- jibe:careers.amd.com request failed after 3 attempts: https://careers.amd.com/api/jobs -- HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?page=1&sortBy=relevance&descending=false&internal=false&location=India (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f1d201e2090>, 'Connection to careers.amd.com timed out. (connect timeout=20)'))
+  FAILED: Capgemini -- capgemini request failed after 3 attempts: https://cg-jobstream-api.azurewebsites.net/api/job-search -- 403 Client Error: Ip Forbidden for url: https://cg-jobstream-api.azurewebsites.net/api/job-search?page=1&size=100&country_code=in-en
+  FAILED: Delhivery -- darwinbox:delhivery request failed after 3 attempts: https://delhivery.darwinbox.in/ms/candidateapi/job -- 403 Client Error: Forbidden for url: https://delhivery.darwinbox.in/ms/candidateapi/job?page=1&limit=50
+  FAILED: NXP Semiconductors -- workday:nxp request failed after 3 attempts: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs -- 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs
+  FAILED: C-DAC -- govt source 'cdac': no page could be fetched
+[ats-pipeline] India/Remote-India jobs: 48972 | Top matches (score >= threshold): 393
+     95  Amazon: Data Scientist, International Seller Services (Bengaluru, Karnataka, IND)
+     85  Cisco: Software Engineer – AI/ML (Bangalore, India)
+     85  Cisco: Software Engineer – AI/ML (Bangalore, India)
+     85  Infosys: AI/ML/GEN AI Engineer (Bangalore, India)
+     85  Infosys: AI,ML GEN AI Engineer (Bangalore, India)
+     85  Infosys: Data Scientist, AI/ML/DL Engineer, GenAI Engineer (Bangalore, India)
+     85  PayPal: Software Engineer - Fullstack (Chennai, Tamil Nadu, India)
+     80  Hewlett Packard Enterprise: Systems software Engineer (Bengaluru, Karnātaka, India)
+     80  Hewlett Packard Enterprise: AI Data Foundation Research Engineer (Bengaluru, Karnātaka, India)
+     80  Infineon Technologies: Junior Software Developer (Contract) (Bangalore)
+[ats-pipeline] Status breakdown: {'UNCHANGED': 17551, 'NEW': 9, 'UPDATED': 9, 'CLOSED': 83864}
+
+[ats-pipeline] {'total': 101433, 'top_matches': 393, 'india': 10554, 'new': 9, 'fresher': 9551, 'internships': 1074, 'cse': 3497, 'closing_soon': 0}
+[ats-pipeline] Written: output/ats_jobs.xlsx, output/ats_jobs.json
+[ats-pipeline] finished in 457s
